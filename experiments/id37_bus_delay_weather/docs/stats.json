@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T10:25:21.900685",
-  "total_observations": 2400336,
-  "observations_with_weather": 2396015,
+  "generated_at": "2026-11-29T10:55:27.859452",
+  "total_observations": 2402994,
+  "observations_with_weather": 2398673,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-11-29 10:21:54.419473",
+  "period_end": "2026-11-29 10:52:21.184468",
   "delay_seconds": {
     "mean": 190.5,
     "median": 107.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2391946,
-    "rows_total": 2396015,
+    "rows_with_precipitation_data": 2394604,
+    "rows_total": 2398673,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -367,49 +367,49 @@
     },
     {
       "date": "2026-11-29",
-      "n": 14795,
-      "mean_delay": 111.07293004393377,
+      "n": 17453,
+      "mean_delay": 119.12777172978858,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-11-29T10:21:34+09:00",
-      "busroute": "Kusa63",
-      "busstop": "Hareza池袋",
-      "delay_seconds": 214.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-11-29T10:21:34+09:00",
-      "busroute": "Shina99",
-      "busstop": "港南五丁目",
-      "delay_seconds": 94.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-11-29T10:21:34+09:00",
-      "busroute": "Hashi86",
-      "busstop": "麻布十番駅前",
-      "delay_seconds": 334.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-11-29T10:21:34+09:00",
-      "busroute": "Ume70",
-      "busstop": "小川三差路",
+      "actual_time": "2026-11-29T10:51:34+09:00",
+      "busroute": "Ume01",
+      "busstop": "大柳",
       "delay_seconds": 34.0,
-      "amedas_station": "所沢",
+      "amedas_station": "青梅",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-29T10:21:34+09:00",
-      "busroute": "Ike86",
-      "busstop": "大久保通り",
-      "delay_seconds": 94.0,
+      "actual_time": "2026-11-29T10:51:34+09:00",
+      "busroute": "T05-1",
+      "busstop": "ホテルマリナーズコート東京前",
+      "delay_seconds": 394.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-11-29T10:51:33+09:00",
+      "busroute": "Nishiki37",
+      "busstop": "文花三丁目",
+      "delay_seconds": 213.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-11-29T10:51:32+09:00",
+      "busroute": "T05-1",
+      "busstop": "有楽町駅前",
+      "delay_seconds": 212.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-11-29T10:51:32+09:00",
+      "busroute": "Kusa41",
+      "busstop": "梅島第二小学校通り",
+      "delay_seconds": 32.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
