@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T11:25:33.733905",
-  "total_observations": 2405770,
-  "observations_with_weather": 2401449,
+  "generated_at": "2026-11-29T11:55:40.702297",
+  "total_observations": 2408548,
+  "observations_with_weather": 2404227,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-11-29 11:22:45.937745",
+  "period_end": "2026-11-29 11:53:10.075987",
   "delay_seconds": {
     "mean": 190.5,
     "median": 107.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2397380,
-    "rows_total": 2401449,
+    "rows_with_precipitation_data": 2400158,
+    "rows_total": 2404227,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -367,49 +367,49 @@
     },
     {
       "date": "2026-11-29",
-      "n": 20229,
-      "mean_delay": 127.68668742893865,
+      "n": 23007,
+      "mean_delay": 136.3425479201982,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-11-29T11:22:05+09:00",
+      "actual_time": "2026-11-29T11:52:35+09:00",
+      "busroute": "Ume76Hei",
+      "busstop": "大柳",
+      "delay_seconds": 35.0,
+      "amedas_station": "青梅",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-11-29T11:52:35+09:00",
       "busroute": "Shina96",
-      "busstop": "東京海洋大学本部前",
-      "delay_seconds": 125.0,
+      "busstop": "天王洲運河",
+      "delay_seconds": 155.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-29T11:22:04+09:00",
-      "busroute": "Shina96",
-      "busstop": "品川駅港南口",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-11-29T11:52:33+09:00",
+      "busroute": "Shuku75",
+      "busstop": "東新宿駅前",
+      "delay_seconds": 213.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-29T11:22:04+09:00",
-      "busroute": "Hama95",
-      "busstop": "芝浦水再生センター前",
-      "delay_seconds": 244.0,
+      "actual_time": "2026-11-29T11:52:33+09:00",
+      "busroute": "Kusa43",
+      "busstop": "千住二丁目",
+      "delay_seconds": 153.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-29T11:22:04+09:00",
-      "busroute": "T05-2",
-      "busstop": "晴海三丁目",
-      "delay_seconds": 64.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-11-29T11:22:03+09:00",
-      "busroute": "Nishiki28",
-      "busstop": "大島二丁目",
-      "delay_seconds": 63.0,
+      "actual_time": "2026-11-29T11:52:33+09:00",
+      "busroute": "Shiro61",
+      "busstop": "目白五丁目",
+      "delay_seconds": 153.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
