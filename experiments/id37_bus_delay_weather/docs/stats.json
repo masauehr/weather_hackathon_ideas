@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-29T19:27:10.418486",
-  "total_observations": 2449441,
-  "observations_with_weather": 2445120,
+  "generated_at": "2026-11-29T19:57:16.519100",
+  "total_observations": 2451365,
+  "observations_with_weather": 2447044,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-11-29 19:24:45.349394",
+  "period_end": "2026-11-29 19:55:14.786568",
   "delay_seconds": {
-    "mean": 191.4,
+    "mean": 191.5,
     "median": 107.0,
     "max": 25119.0,
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2441051,
-    "rows_total": 2445120,
+    "rows_with_precipitation_data": 2442975,
+    "rows_total": 2447044,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -367,48 +367,48 @@
     },
     {
       "date": "2026-11-29",
-      "n": 63900,
-      "mean_delay": 207.85125195618153,
+      "n": 65824,
+      "mean_delay": 208.58875182304325,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-11-29T19:24:35+09:00",
-      "busroute": "Rinkai28-1",
-      "busstop": "葛西工科高校前",
-      "delay_seconds": 95.0,
-      "amedas_station": "江戸川臨海",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-11-29T19:24:34+09:00",
-      "busroute": "Tan96",
-      "busstop": "八ツ山橋",
-      "delay_seconds": 154.0,
+      "actual_time": "2026-11-29T19:54:34+09:00",
+      "busroute": "Kusa63",
+      "busstop": "とげぬき地蔵前",
+      "delay_seconds": 394.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-29T19:24:34+09:00",
-      "busroute": "Shina93",
-      "busstop": "品川駅高輪口",
+      "actual_time": "2026-11-29T19:54:34+09:00",
+      "busroute": "T05-1",
+      "busstop": "はるみらい前",
       "delay_seconds": 94.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-29T19:24:34+09:00",
+      "actual_time": "2026-11-29T19:54:33+09:00",
       "busroute": "Kusa41",
-      "busstop": "荒川四丁目",
-      "delay_seconds": 154.0,
+      "busstop": "梅島第二小学校通り",
+      "delay_seconds": 33.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-29T19:24:33+09:00",
-      "busroute": "Shiro61",
-      "busstop": "南長崎六丁目",
+      "actual_time": "2026-11-29T19:54:33+09:00",
+      "busroute": "Shina97",
+      "busstop": "四ノ橋",
+      "delay_seconds": 213.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-11-29T19:54:33+09:00",
+      "busroute": "T05-1",
+      "busstop": "有楽町駅前",
       "delay_seconds": 93.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
