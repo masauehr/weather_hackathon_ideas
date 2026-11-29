@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-29T15:56:28.406288",
-  "total_observations": 2430784,
-  "observations_with_weather": 2426463,
+  "generated_at": "2026-11-29T16:26:34.386027",
+  "total_observations": 2433675,
+  "observations_with_weather": 2429354,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-11-29 15:51:40.684856",
+  "period_end": "2026-11-29 16:22:05.112768",
   "delay_seconds": {
-    "mean": 190.9,
+    "mean": 191.0,
     "median": 107.0,
     "max": 25119.0,
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2422394,
-    "rows_total": 2426463,
+    "rows_with_precipitation_data": 2425285,
+    "rows_total": 2429354,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -367,49 +367,49 @@
     },
     {
       "date": "2026-11-29",
-      "n": 45243,
-      "mean_delay": 186.52392635324802,
+      "n": 48134,
+      "mean_delay": 190.9813852993726,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-11-29T15:51:05+09:00",
-      "busroute": "Hashi86",
-      "busstop": "目黒駅前",
-      "delay_seconds": 5.0,
+      "actual_time": "2026-11-29T16:21:34+09:00",
+      "busroute": "Kusa63",
+      "busstop": "とげぬき地蔵前",
+      "delay_seconds": 34.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-29T15:51:04+09:00",
-      "busroute": "Haya77",
-      "busstop": "東新宿駅前",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-11-29T16:21:34+09:00",
+      "busroute": "Shuku75",
+      "busstop": "四谷駅前",
+      "delay_seconds": 94.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-29T15:51:04+09:00",
-      "busroute": "Cha51",
-      "busstop": "本郷三丁目駅前",
-      "delay_seconds": 244.0,
+      "actual_time": "2026-11-29T16:21:34+09:00",
+      "busroute": "Shibu88",
+      "busstop": "六本木駅前",
+      "delay_seconds": 274.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-29T15:51:03+09:00",
-      "busroute": "Ta87",
-      "busstop": "渋谷車庫前",
-      "delay_seconds": 3.0,
-      "amedas_station": "東京",
+      "actual_time": "2026-11-29T16:21:33+09:00",
+      "busroute": "Rinkai28-1",
+      "busstop": "葛西南高校入口",
+      "delay_seconds": 153.0,
+      "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-29T15:51:03+09:00",
-      "busroute": "Ou55",
-      "busstop": "池袋駅東口（⑩のりば）",
-      "delay_seconds": 63.0,
+      "actual_time": "2026-11-29T16:21:32+09:00",
+      "busroute": "Ou78",
+      "busstop": "中野天神前",
+      "delay_seconds": 32.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
