@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T11:10:41.621973",
-  "total_observations": 2482724,
-  "observations_with_weather": 2478403,
+  "generated_at": "2026-11-30T11:40:55.066520",
+  "total_observations": 2485794,
+  "observations_with_weather": 2481473,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-11-30 11:08:36.420007",
+  "period_end": "2026-11-30 11:40:06.656558",
   "delay_seconds": {
-    "mean": 191.5,
+    "mean": 191.6,
     "median": 107.0,
     "max": 25119.0,
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2474334,
-    "rows_total": 2478403,
+    "rows_with_precipitation_data": 2477404,
+    "rows_total": 2481473,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -373,49 +373,49 @@
     },
     {
       "date": "2026-11-30",
-      "n": 24672,
-      "mean_delay": 184.11997405966278,
+      "n": 27742,
+      "mean_delay": 189.68736933169922,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-11-30T11:08:05+09:00",
-      "busroute": "Nishiki40",
-      "busstop": "南千住駅東口",
-      "delay_seconds": 5.0,
+      "actual_time": "2026-11-30T11:39:36+09:00",
+      "busroute": "Neri68",
+      "busstop": "落合南長崎駅前",
+      "delay_seconds": 156.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T11:08:04+09:00",
-      "busroute": "Rinkai28-2",
-      "busstop": "一之江駅前",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-11-30T11:39:35+09:00",
+      "busroute": "Ou78",
+      "busstop": "高円寺陸橋",
+      "delay_seconds": 215.0,
+      "amedas_station": "練馬",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-11-30T11:39:35+09:00",
+      "busroute": "T05-2",
+      "busstop": "有明二丁目",
+      "delay_seconds": 35.0,
       "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T11:08:04+09:00",
-      "busroute": "Kusa41",
-      "busstop": "中入谷(なかいりや（たいとうく）)",
-      "delay_seconds": 64.0,
+      "actual_time": "2026-11-30T11:39:34+09:00",
+      "busroute": "Ou55",
+      "busstop": "豊島八丁目",
+      "delay_seconds": 94.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T11:08:04+09:00",
-      "busroute": "Shiro61",
-      "busstop": "歌舞伎町",
-      "delay_seconds": 124.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-11-30T11:08:03+09:00",
-      "busroute": "Ou40Kou",
-      "busstop": "堀割",
-      "delay_seconds": 183.0,
+      "actual_time": "2026-11-30T11:39:34+09:00",
+      "busroute": "Higashi43",
+      "busstop": "東大農学部前",
+      "delay_seconds": 94.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
