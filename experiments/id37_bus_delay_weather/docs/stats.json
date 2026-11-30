@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T13:42:04.751830",
-  "total_observations": 2496427,
-  "observations_with_weather": 2492106,
+  "generated_at": "2026-11-30T14:12:30.672338",
+  "total_observations": 2499373,
+  "observations_with_weather": 2495052,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-11-30 13:36:39.277917",
+  "period_end": "2026-11-30 14:08:33.176546",
   "delay_seconds": {
-    "mean": 191.7,
+    "mean": 191.8,
     "median": 107.0,
     "max": 25119.0,
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2488037,
-    "rows_total": 2492106,
+    "rows_with_precipitation_data": 2490983,
+    "rows_total": 2495052,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -373,49 +373,49 @@
     },
     {
       "date": "2026-11-30",
-      "n": 38375,
-      "mean_delay": 200.79601302931596,
+      "n": 41321,
+      "mean_delay": 202.75603204181894,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-11-30T13:36:05+09:00",
-      "busroute": "Shibu66",
-      "busstop": "和泉一丁目",
-      "delay_seconds": 65.0,
-      "amedas_station": "世田谷",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-11-30T13:36:04+09:00",
-      "busroute": "Ou41",
-      "busstop": "王子四丁目",
-      "delay_seconds": 124.0,
+      "actual_time": "2026-11-30T14:08:06+09:00",
+      "busroute": "Higashi42-2",
+      "busstop": "蔵前二丁目",
+      "delay_seconds": 66.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T13:36:04+09:00",
-      "busroute": "Higashi43",
-      "busstop": "西尾久一丁目",
+      "actual_time": "2026-11-30T14:08:04+09:00",
+      "busroute": "Ta87",
+      "busstop": "恵比寿一丁目",
       "delay_seconds": 4.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T13:36:03+09:00",
+      "actual_time": "2026-11-30T14:08:04+09:00",
       "busroute": "T05-2",
-      "busstop": "有明クリーンセンター前",
-      "delay_seconds": 303.0,
-      "amedas_station": "江戸川臨海",
+      "busstop": "有明一丁目",
+      "delay_seconds": 4.0,
+      "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T13:36:03+09:00",
-      "busroute": "Shina99",
-      "busstop": "港南大橋東詰",
-      "delay_seconds": 183.0,
+      "actual_time": "2026-11-30T14:08:04+09:00",
+      "busroute": "Ou45",
+      "busstop": "王子三丁目",
+      "delay_seconds": 244.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-11-30T14:08:04+09:00",
+      "busroute": "Higashi42-1",
+      "busstop": "蔵前一丁目",
+      "delay_seconds": 64.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
