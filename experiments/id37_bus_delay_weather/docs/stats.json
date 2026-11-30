@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T16:13:40.622511",
-  "total_observations": 2511323,
-  "observations_with_weather": 2507002,
+  "generated_at": "2026-11-30T16:43:57.192726",
+  "total_observations": 2514899,
+  "observations_with_weather": 2510578,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-11-30 16:11:11.862865",
+  "period_end": "2026-11-30 16:43:00.473509",
   "delay_seconds": {
-    "mean": 192.1,
+    "mean": 192.2,
     "median": 107.0,
     "max": 25119.0,
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2502933,
-    "rows_total": 2507002,
+    "rows_with_precipitation_data": 2506509,
+    "rows_total": 2510578,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -373,50 +373,50 @@
     },
     {
       "date": "2026-11-30",
-      "n": 53271,
-      "mean_delay": 213.94886523624487,
+      "n": 56847,
+      "mean_delay": 218.40925642514117,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-11-30T16:10:33+09:00",
+      "actual_time": "2026-11-30T16:42:35+09:00",
+      "busroute": "Shina99",
+      "busstop": "港南四丁目",
+      "delay_seconds": 95.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-11-30T16:42:35+09:00",
+      "busroute": "Ta87",
+      "busstop": "白金高輪駅前",
+      "delay_seconds": 35.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-11-30T16:42:34+09:00",
       "busroute": "Hata44",
-      "busstop": "東田端一丁目",
-      "delay_seconds": 93.0,
+      "busstop": "田端新町",
+      "delay_seconds": 94.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T16:10:33+09:00",
-      "busroute": "Shibu66",
-      "busstop": "高円寺陸橋",
-      "delay_seconds": 273.0,
-      "amedas_station": "練馬",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-11-30T16:10:32+09:00",
-      "busroute": "Cha07",
-      "busstop": "順天堂病院前",
-      "delay_seconds": 92.0,
+      "actual_time": "2026-11-30T16:42:34+09:00",
+      "busroute": "Ou78",
+      "busstop": "神谷一丁目",
+      "delay_seconds": 214.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T16:10:32+09:00",
-      "busroute": "Mon33",
-      "busstop": "清澄白河駅前",
-      "delay_seconds": 32.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-11-30T16:10:31+09:00",
-      "busroute": "Higashi15",
-      "busstop": "晴海一丁目",
-      "delay_seconds": 211.0,
-      "amedas_station": "東京",
+      "actual_time": "2026-11-30T16:42:34+09:00",
+      "busroute": "Ume76Hei",
+      "busstop": "畑中神社前",
+      "delay_seconds": 94.0,
+      "amedas_station": "青梅",
       "precipitation10m_mm": 0.0
     }
   ]
