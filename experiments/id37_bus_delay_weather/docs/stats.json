@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T22:10:00.615827",
-  "total_observations": 2521211,
-  "observations_with_weather": 2516890,
+  "generated_at": "2026-11-30T22:40:15.942943",
+  "total_observations": 2522023,
+  "observations_with_weather": 2517702,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-11-30 22:06:29.115110",
+  "period_end": "2026-11-30 22:38:04.695315",
   "delay_seconds": {
     "mean": 192.4,
     "median": 107.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2512522,
-    "rows_total": 2516890,
+    "rows_with_precipitation_data": 2513334,
+    "rows_total": 2517702,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -373,49 +373,49 @@
     },
     {
       "date": "2026-11-30",
-      "n": 63159,
-      "mean_delay": 224.75503095362498,
+      "n": 63971,
+      "mean_delay": 225.2457988776164,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-11-30T22:06:05+09:00",
-      "busroute": "Ue69",
-      "busstop": "上野公園",
-      "delay_seconds": 5.0,
+      "actual_time": "2026-11-30T22:37:32+09:00",
+      "busroute": "Higashi42-1",
+      "busstop": "駒形橋",
+      "delay_seconds": 332.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T22:06:04+09:00",
-      "busroute": "Ta87",
-      "busstop": "恵比寿四丁目",
-      "delay_seconds": 64.0,
+      "actual_time": "2026-11-30T22:37:31+09:00",
+      "busroute": "Shinko21",
+      "busstop": "船堀一丁目",
+      "delay_seconds": 211.0,
+      "amedas_station": "江戸川臨海",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-11-30T22:37:29+09:00",
+      "busroute": "Ou40Shutsunyuu",
+      "busstop": "江北四丁目",
+      "delay_seconds": 209.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T22:06:04+09:00",
-      "busroute": "Shuku91",
-      "busstop": "釜寺",
-      "delay_seconds": 64.0,
-      "amedas_station": "世田谷",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-11-30T22:06:04+09:00",
-      "busroute": "Ue46",
-      "busstop": "浅草一丁目",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-11-30T22:37:27+09:00",
+      "busroute": "Nishiki37",
+      "busstop": "八広",
+      "delay_seconds": 27.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T22:06:03+09:00",
-      "busroute": "Ou55",
-      "busstop": "王子駅前",
-      "delay_seconds": 3.0,
+      "actual_time": "2026-11-30T22:37:26+09:00",
+      "busroute": "To07",
+      "busstop": "江東車庫前",
+      "delay_seconds": 146.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
