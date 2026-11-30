@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T10:40:35.380184",
-  "total_observations": 2479470,
-  "observations_with_weather": 2475149,
+  "generated_at": "2026-11-30T11:10:41.621973",
+  "total_observations": 2482724,
+  "observations_with_weather": 2478403,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-11-30 10:37:55.738462",
+  "period_end": "2026-11-30 11:08:36.420007",
   "delay_seconds": {
     "mean": 191.5,
     "median": 107.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2471080,
-    "rows_total": 2475149,
+    "rows_with_precipitation_data": 2474334,
+    "rows_total": 2478403,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -373,49 +373,49 @@
     },
     {
       "date": "2026-11-30",
-      "n": 21418,
-      "mean_delay": 178.88747782239238,
+      "n": 24672,
+      "mean_delay": 184.11997405966278,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-11-30T10:37:35+09:00",
-      "busroute": "Shina99",
-      "busstop": "港南中学校前",
-      "delay_seconds": 275.0,
+      "actual_time": "2026-11-30T11:08:05+09:00",
+      "busroute": "Nishiki40",
+      "busstop": "南千住駅東口",
+      "delay_seconds": 5.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T10:37:35+09:00",
-      "busroute": "Rinkai28-1",
-      "busstop": "長島町交差点",
-      "delay_seconds": 95.0,
+      "actual_time": "2026-11-30T11:08:04+09:00",
+      "busroute": "Rinkai28-2",
+      "busstop": "一之江駅前",
+      "delay_seconds": 4.0,
       "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T10:37:34+09:00",
-      "busroute": "Hata44",
-      "busstop": "大門小学校前",
-      "delay_seconds": 94.0,
+      "actual_time": "2026-11-30T11:08:04+09:00",
+      "busroute": "Kusa41",
+      "busstop": "中入谷(なかいりや（たいとうく）)",
+      "delay_seconds": 64.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T10:37:33+09:00",
-      "busroute": "Ue58",
-      "busstop": "根津駅前",
-      "delay_seconds": 213.0,
+      "actual_time": "2026-11-30T11:08:04+09:00",
+      "busroute": "Shiro61",
+      "busstop": "歌舞伎町",
+      "delay_seconds": 124.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T10:37:33+09:00",
-      "busroute": "Shina99",
-      "busstop": "港南中学校前",
-      "delay_seconds": 33.0,
+      "actual_time": "2026-11-30T11:08:03+09:00",
+      "busroute": "Ou40Kou",
+      "busstop": "堀割",
+      "delay_seconds": 183.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
