@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T17:14:13.931352",
-  "total_observations": 2517990,
-  "observations_with_weather": 2513669,
+  "generated_at": "2026-11-30T18:01:56.409298",
+  "total_observations": 2519229,
+  "observations_with_weather": 2514908,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-11-30 17:09:37.815328",
+  "period_end": "2026-11-30 17:20:10.408511",
   "delay_seconds": {
-    "mean": 192.3,
+    "mean": 192.4,
     "median": 107.0,
     "max": 25119.0,
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2509600,
-    "rows_total": 2513669,
+    "rows_with_precipitation_data": 2510839,
+    "rows_total": 2514908,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -373,50 +373,50 @@
     },
     {
       "date": "2026-11-30",
-      "n": 59938,
-      "mean_delay": 221.938703326771,
+      "n": 61177,
+      "mean_delay": 223.61269758242477,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-11-30T17:09:04+09:00",
-      "busroute": "Ike86",
-      "busstop": "日清食品前",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-11-30T17:19:34+09:00",
+      "busroute": "Kusa63",
+      "busstop": "浅草一丁目",
+      "delay_seconds": 154.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T17:09:04+09:00",
-      "busroute": "Rinkai28-2",
-      "busstop": "臨海車庫前",
-      "delay_seconds": 124.0,
-      "amedas_station": "江戸川臨海",
+      "actual_time": "2026-11-30T17:19:34+09:00",
+      "busroute": "Ou78",
+      "busstop": "武蔵野病院前",
+      "delay_seconds": 574.0,
+      "amedas_station": "練馬",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T17:09:03+09:00",
-      "busroute": "Ou45",
-      "busstop": "北千住駅前",
-      "delay_seconds": 3.0,
+      "actual_time": "2026-11-30T17:19:33+09:00",
+      "busroute": "Hashi86",
+      "busstop": "虎ノ門五丁目",
+      "delay_seconds": 153.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T17:09:03+09:00",
+      "actual_time": "2026-11-30T17:19:33+09:00",
       "busroute": "Ou40Kou",
-      "busstop": "飛鳥山",
-      "delay_seconds": 783.0,
+      "busstop": "王子駅前",
+      "delay_seconds": 93.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-11-30T17:09:03+09:00",
-      "busroute": "Kita47",
-      "busstop": "保木間一丁目",
-      "delay_seconds": 183.0,
-      "amedas_station": "越谷",
+      "actual_time": "2026-11-30T17:19:33+09:00",
+      "busroute": "Kame29",
+      "busstop": "亀戸駅前",
+      "delay_seconds": 33.0,
+      "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
   ]
