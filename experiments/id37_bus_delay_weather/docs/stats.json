@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T12:00:09.633458",
-  "total_observations": 2551477,
-  "observations_with_weather": 2547156,
+  "generated_at": "2026-12-01T12:30:15.880800",
+  "total_observations": 2554393,
+  "observations_with_weather": 2550072,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-01 11:56:14.688397",
+  "period_end": "2026-12-01 12:26:39.505021",
   "delay_seconds": {
     "mean": 192.1,
     "median": 107.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2542788,
-    "rows_total": 2547156,
+    "rows_with_precipitation_data": 2545704,
+    "rows_total": 2550072,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -379,50 +379,50 @@
     },
     {
       "date": "2026-12-01",
-      "n": 29232,
-      "mean_delay": 163.59876163108922,
+      "n": 32148,
+      "mean_delay": 164.5761478163494,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-01T11:55:36+09:00",
-      "busroute": "Higashi42-2",
-      "busstop": "清川二丁目",
-      "delay_seconds": 36.0,
+      "actual_time": "2026-12-01T12:26:04+09:00",
+      "busroute": "Shina91",
+      "busstop": "八潮南",
+      "delay_seconds": 64.0,
+      "amedas_station": "羽田",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-01T12:26:04+09:00",
+      "busroute": "Ta87",
+      "busstop": "恵比寿二丁目",
+      "delay_seconds": 4.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-01T11:55:34+09:00",
-      "busroute": "Ue69",
-      "busstop": "湯島三丁目",
-      "delay_seconds": 214.0,
+      "actual_time": "2026-12-01T12:26:04+09:00",
+      "busroute": "Hashi86",
+      "busstop": "天現寺橋",
+      "delay_seconds": 364.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-01T11:55:34+09:00",
-      "busroute": "Ike65",
-      "busstop": "南長崎二丁目",
-      "delay_seconds": 274.0,
+      "actual_time": "2026-12-01T12:26:04+09:00",
+      "busroute": "Ue46",
+      "busstop": "南千住八丁目",
+      "delay_seconds": 184.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-01T11:55:33+09:00",
-      "busroute": "Rinkai28-2",
-      "busstop": "江戸川臨海郵便局前",
-      "delay_seconds": 93.0,
-      "amedas_station": "江戸川臨海",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-01T11:55:32+09:00",
-      "busroute": "Kasai24",
-      "busstop": "南葛西小学校前",
-      "delay_seconds": 92.0,
-      "amedas_station": "江戸川臨海",
+      "actual_time": "2026-12-01T12:26:04+09:00",
+      "busroute": "T05-1",
+      "busstop": "銀座四丁目",
+      "delay_seconds": 64.0,
+      "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
   ]
