@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T16:31:09.649811",
-  "total_observations": 2578820,
-  "observations_with_weather": 2574499,
+  "generated_at": "2026-12-01T17:01:16.531992",
+  "total_observations": 2582470,
+  "observations_with_weather": 2578149,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-01 16:30:16.153294",
+  "period_end": "2026-12-01 17:00:41.416718",
   "delay_seconds": {
     "mean": 192.0,
     "median": 107.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2570131,
-    "rows_total": 2574499,
+    "rows_with_precipitation_data": 2573781,
+    "rows_total": 2578149,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -379,50 +379,50 @@
     },
     {
       "date": "2026-12-01",
-      "n": 56575,
-      "mean_delay": 173.36915598762704,
+      "n": 60225,
+      "mean_delay": 175.25896222498963,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-01T16:30:06+09:00",
-      "busroute": "Ume70",
-      "busstop": "青梅街道駅前",
-      "delay_seconds": 306.0,
-      "amedas_station": "府中",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-01T16:30:05+09:00",
-      "busroute": "Ue69",
-      "busstop": "江戸川橋",
-      "delay_seconds": 65.0,
+      "actual_time": "2026-12-01T17:00:03+09:00",
+      "busroute": "Ue58",
+      "busstop": "音羽二丁目",
+      "delay_seconds": 3.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-01T16:30:05+09:00",
-      "busroute": "T05-1",
-      "busstop": "数寄屋橋",
-      "delay_seconds": 365.0,
+      "actual_time": "2026-12-01T17:00:03+09:00",
+      "busroute": "I98",
+      "busstop": "ダイトー大井物流センター前",
+      "delay_seconds": 3.0,
+      "amedas_station": "羽田",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-01T17:00:03+09:00",
+      "busroute": "Higashi42-2",
+      "busstop": "浅草橋",
+      "delay_seconds": 63.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-01T16:30:05+09:00",
-      "busroute": "Ue01",
-      "busstop": "東大病院前",
-      "delay_seconds": 125.0,
-      "amedas_station": "東京",
+      "actual_time": "2026-12-01T17:00:03+09:00",
+      "busroute": "Nishiki28",
+      "busstop": "東砂団地",
+      "delay_seconds": 3.0,
+      "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-01T16:30:04+09:00",
-      "busroute": "Ume77Kou",
-      "busstop": "宗泉寺",
-      "delay_seconds": 244.0,
-      "amedas_station": "青梅",
+      "actual_time": "2026-12-01T17:00:03+09:00",
+      "busroute": "Ike86",
+      "busstop": "新宿伊勢丹前",
+      "delay_seconds": 3.0,
+      "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
   ]
