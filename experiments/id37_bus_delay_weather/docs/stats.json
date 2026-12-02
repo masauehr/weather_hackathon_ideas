@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T04:36:41.232924",
-  "total_observations": 2695690,
-  "observations_with_weather": 2691369,
+  "generated_at": "2026-12-03T05:06:48.417963",
+  "total_observations": 2695691,
+  "observations_with_weather": 2691370,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-02 23:39:20.495642",
+  "period_end": "2026-12-03 05:03:54.941188",
   "delay_seconds": {
     "mean": 191.8,
     "median": 106.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2687001,
-    "rows_total": 2691369,
+    "rows_with_precipitation_data": 2687002,
+    "rows_total": 2691370,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -388,9 +388,23 @@
       "n": 97617,
       "mean_delay": 184.71370765338006,
       "n_rain": 0
+    },
+    {
+      "date": "2026-12-03",
+      "n": 1,
+      "mean_delay": 4.0,
+      "n_rain": 0
     }
   ],
   "latest_observations": [
+    {
+      "actual_time": "2026-12-03T05:02:04+09:00",
+      "busroute": "Ichi01",
+      "busstop": "新橋駅前",
+      "delay_seconds": 4.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
     {
       "actual_time": "2026-12-02T23:37:58+09:00",
       "busroute": "T02",
@@ -420,14 +434,6 @@
       "busroute": "T02",
       "busstop": "本郷三丁目駅前",
       "delay_seconds": 1.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-02T23:23:27+09:00",
-      "busroute": "Higashi42-1",
-      "busstop": "清川二丁目",
-      "delay_seconds": 507.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
