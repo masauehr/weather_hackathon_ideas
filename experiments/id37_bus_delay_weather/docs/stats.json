@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T15:28:22.536857",
-  "total_observations": 2657777,
-  "observations_with_weather": 2653456,
+  "generated_at": "2026-12-02T15:58:28.830566",
+  "total_observations": 2661018,
+  "observations_with_weather": 2656697,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-02 15:24:14.820006",
+  "period_end": "2026-12-02 15:54:52.327738",
   "delay_seconds": {
     "mean": 191.4,
     "median": 106.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2649088,
-    "rows_total": 2653456,
+    "rows_with_precipitation_data": 2652329,
+    "rows_total": 2656697,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -385,50 +385,50 @@
     },
     {
       "date": "2026-12-02",
-      "n": 59704,
-      "mean_delay": 162.06823663406138,
+      "n": 62945,
+      "mean_delay": 164.2803717531178,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-02T15:23:35+09:00",
+      "actual_time": "2026-12-02T15:54:36+09:00",
       "busroute": "Ume70",
-      "busstop": "殿ヶ谷",
-      "delay_seconds": 155.0,
+      "busstop": "小川町一丁目アパート前",
+      "delay_seconds": 156.0,
       "amedas_station": "所沢",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-02T15:23:35+09:00",
-      "busroute": "Shina99",
-      "busstop": "港南中学校前",
-      "delay_seconds": 155.0,
+      "actual_time": "2026-12-02T15:54:36+09:00",
+      "busroute": "Higashi42-2",
+      "busstop": "今戸",
+      "delay_seconds": 36.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-02T15:23:34+09:00",
-      "busroute": "Ta87",
-      "busstop": "恵比寿一丁目",
-      "delay_seconds": 34.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-02T15:23:33+09:00",
+      "actual_time": "2026-12-02T15:54:34+09:00",
       "busroute": "Ike86",
-      "busstop": "神南一丁目",
-      "delay_seconds": 1053.0,
+      "busstop": "学習院戸山キャンパス前",
+      "delay_seconds": 814.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-02T15:23:33+09:00",
-      "busroute": "Kame29",
-      "busstop": "西大島駅前",
-      "delay_seconds": 33.0,
-      "amedas_station": "江戸川臨海",
+      "actual_time": "2026-12-02T15:54:34+09:00",
+      "busroute": "Shina98",
+      "busstop": "食肉市場前",
+      "delay_seconds": 154.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-02T15:54:34+09:00",
+      "busroute": "Ike86",
+      "busstop": "宮下公園",
+      "delay_seconds": 1174.0,
+      "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
   ]
