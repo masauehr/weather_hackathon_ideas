@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T05:36:55.362297",
-  "total_observations": 2695700,
-  "observations_with_weather": 2691379,
+  "generated_at": "2026-12-03T06:07:02.466150",
+  "total_observations": 2695770,
+  "observations_with_weather": 2691449,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-03 05:34:25.977119",
+  "period_end": "2026-12-03 06:04:56.628690",
   "delay_seconds": {
     "mean": 191.8,
     "median": 106.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2687011,
-    "rows_total": 2691379,
+    "rows_with_precipitation_data": 2687081,
+    "rows_total": 2691449,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -391,50 +391,50 @@
     },
     {
       "date": "2026-12-03",
-      "n": 10,
-      "mean_delay": 30.3,
+      "n": 80,
+      "mean_delay": 52.3625,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-03T05:33:56+09:00",
-      "busroute": "Nishikatsu20Otsu",
-      "busstop": "臨海町五丁目",
-      "delay_seconds": 116.0,
+      "actual_time": "2026-12-03T06:04:33+09:00",
+      "busroute": "Ryou28",
+      "busstop": "第七葛西小学校前",
+      "delay_seconds": 153.0,
       "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-03T05:33:14+09:00",
-      "busroute": "Ichi01",
-      "busstop": "築地六丁目",
-      "delay_seconds": 14.0,
+      "actual_time": "2026-12-03T06:04:30+09:00",
+      "busroute": "Ume70",
+      "busstop": "東大和市駅前",
+      "delay_seconds": 30.0,
+      "amedas_station": "所沢",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-03T06:04:20+09:00",
+      "busroute": "T02",
+      "busstop": "大塚三丁目",
+      "delay_seconds": 20.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-03T05:32:06+09:00",
-      "busroute": "Shina98",
-      "busstop": "品川駅港南口",
-      "delay_seconds": 6.0,
+      "actual_time": "2026-12-03T06:04:08+09:00",
+      "busroute": "Higashi42-1",
+      "busstop": "清川二丁目",
+      "delay_seconds": 68.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-03T05:28:39+09:00",
-      "busroute": "Nishikatsu20Otsu",
-      "busstop": "臨海町三丁目",
-      "delay_seconds": -21.0,
-      "amedas_station": "江戸川臨海",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-03T05:27:57+09:00",
-      "busroute": "Ichi01",
-      "busstop": "浜離宮前",
-      "delay_seconds": 117.0,
-      "amedas_station": "東京",
+      "actual_time": "2026-12-03T06:04:06+09:00",
+      "busroute": "Ou78",
+      "busstop": "高円寺南四丁目",
+      "delay_seconds": 126.0,
+      "amedas_station": "練馬",
       "precipitation10m_mm": 0.0
     }
   ]
