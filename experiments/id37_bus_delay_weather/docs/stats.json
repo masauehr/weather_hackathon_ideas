@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T23:00:02.951012",
-  "total_observations": 2695633,
-  "observations_with_weather": 2691312,
+  "generated_at": "2026-12-02T23:30:10.253253",
+  "total_observations": 2695688,
+  "observations_with_weather": 2691367,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-02 22:58:37.716885",
+  "period_end": "2026-12-02 23:29:07.681720",
   "delay_seconds": {
     "mean": 191.8,
     "median": 106.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2686944,
-    "rows_total": 2691312,
+    "rows_with_precipitation_data": 2686999,
+    "rows_total": 2691367,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -385,49 +385,49 @@
     },
     {
       "date": "2026-12-02",
-      "n": 97560,
-      "mean_delay": 184.56552890528906,
+      "n": 97615,
+      "mean_delay": 184.71570967576704,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-02T22:58:01+09:00",
-      "busroute": "Ii64",
-      "busstop": "小滝橋車庫前",
+      "actual_time": "2026-12-02T23:27:15+09:00",
+      "busroute": "T02",
+      "busstop": "大塚四丁目",
+      "delay_seconds": 1635.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-02T23:26:01+09:00",
+      "busroute": "T02",
+      "busstop": "本郷三丁目駅前",
       "delay_seconds": 1.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-02T22:57:43+09:00",
-      "busroute": "Kita47",
-      "busstop": "六月町",
-      "delay_seconds": 163.0,
-      "amedas_station": "越谷",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-02T22:57:36+09:00",
-      "busroute": "Ou40Shutsunyuu",
-      "busstop": "王子五丁目",
-      "delay_seconds": 216.0,
+      "actual_time": "2026-12-02T23:23:27+09:00",
+      "busroute": "Higashi42-1",
+      "busstop": "清川二丁目",
+      "delay_seconds": 507.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-02T22:57:35+09:00",
-      "busroute": "T05-2",
-      "busstop": "数寄屋橋",
-      "delay_seconds": 1655.0,
+      "actual_time": "2026-12-02T23:23:12+09:00",
+      "busroute": "T02",
+      "busstop": "小石川四丁目",
+      "delay_seconds": 1752.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-02T22:57:34+09:00",
-      "busroute": "Kame26",
-      "busstop": "亀戸九丁目",
-      "delay_seconds": 154.0,
+      "actual_time": "2026-12-02T23:23:01+09:00",
+      "busroute": "Ryou28",
+      "busstop": "稲荷神社前(いなりじんじゃまえ（えどがわく）)",
+      "delay_seconds": 61.0,
       "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     }
