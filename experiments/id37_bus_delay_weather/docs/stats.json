@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T15:53:48.525849",
-  "total_observations": 2748004,
-  "observations_with_weather": 2743683,
+  "generated_at": "2026-12-03T16:23:55.090071",
+  "total_observations": 2751422,
+  "observations_with_weather": 2747101,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-03 15:53:01.329037",
+  "period_end": "2026-12-03 16:23:30.455443",
   "delay_seconds": {
     "mean": 191.4,
     "median": 106.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2739315,
-    "rows_total": 2743683,
+    "rows_with_precipitation_data": 2742733,
+    "rows_total": 2747101,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -391,50 +391,50 @@
     },
     {
       "date": "2026-12-03",
-      "n": 52314,
-      "mean_delay": 172.67029858164162,
+      "n": 55732,
+      "mean_delay": 174.62125888179142,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-03T15:52:35+09:00",
-      "busroute": "Kuro77",
-      "busstop": "西麻布",
-      "delay_seconds": 395.0,
+      "actual_time": "2026-12-03T16:23:04+09:00",
+      "busroute": "Higashi42-2",
+      "busstop": "清川二丁目",
+      "delay_seconds": 4.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-03T15:52:32+09:00",
-      "busroute": "Nishiki27",
-      "busstop": "亀戸一丁目",
-      "delay_seconds": 92.0,
+      "actual_time": "2026-12-03T16:23:04+09:00",
+      "busroute": "Ou55",
+      "busstop": "環七新田",
+      "delay_seconds": 64.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-03T15:52:32+09:00",
-      "busroute": "Ou78",
-      "busstop": "中野天神前",
-      "delay_seconds": 512.0,
-      "amedas_station": "練馬",
+      "actual_time": "2026-12-03T16:23:04+09:00",
+      "busroute": "Shina98",
+      "busstop": "東京税関大井出張所前",
+      "delay_seconds": 304.0,
+      "amedas_station": "羽田",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-03T15:52:32+09:00",
-      "busroute": "Sato22",
-      "busstop": "荒川四丁目",
-      "delay_seconds": 212.0,
+      "actual_time": "2026-12-03T16:23:04+09:00",
+      "busroute": "Shiro61",
+      "busstop": "都立新宿山吹高校前",
+      "delay_seconds": 64.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-03T15:52:32+09:00",
-      "busroute": "Rinkai28-1",
-      "busstop": "桑川町",
-      "delay_seconds": 92.0,
-      "amedas_station": "江戸川臨海",
+      "actual_time": "2026-12-03T16:23:04+09:00",
+      "busroute": "Higashi43",
+      "busstop": "荒川土手操車所前",
+      "delay_seconds": 4.0,
+      "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
   ]
