@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-03T12:22:55.548563",
-  "total_observations": 2727134,
-  "observations_with_weather": 2722813,
+  "generated_at": "2026-12-03T12:53:02.694652",
+  "total_observations": 2730015,
+  "observations_with_weather": 2725694,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-03 12:19:32.930717",
+  "period_end": "2026-12-03 12:50:04.271380",
   "delay_seconds": {
-    "mean": 191.4,
+    "mean": 191.5,
     "median": 106.0,
     "max": 25119.0,
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2718445,
-    "rows_total": 2722813,
+    "rows_with_precipitation_data": 2721326,
+    "rows_total": 2725694,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -391,50 +391,50 @@
     },
     {
       "date": "2026-12-03",
-      "n": 31444,
-      "mean_delay": 162.36436204045287,
+      "n": 34325,
+      "mean_delay": 165.0944501092498,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-03T12:19:04+09:00",
-      "busroute": "Ii64",
-      "busstop": "高田馬場駅前",
-      "delay_seconds": 4.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-03T12:19:04+09:00",
-      "busroute": "Ue46",
-      "busstop": "上野松坂屋前",
-      "delay_seconds": 4.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-03T12:19:04+09:00",
+      "actual_time": "2026-12-03T12:49:34+09:00",
       "busroute": "Ike65",
-      "busstop": "池袋駅東口",
-      "delay_seconds": 184.0,
+      "busstop": "目白警察署前",
+      "delay_seconds": 274.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-03T12:19:03+09:00",
+      "actual_time": "2026-12-03T12:49:34+09:00",
+      "busroute": "Ou40Kou",
+      "busstop": "上池袋一丁目",
+      "delay_seconds": 154.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-03T12:49:33+09:00",
       "busroute": "Ou55",
-      "busstop": "王子駅前",
-      "delay_seconds": 123.0,
+      "busstop": "ハートアイランド入口",
+      "delay_seconds": 393.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-03T12:19:03+09:00",
-      "busroute": "Haya81",
-      "busstop": "早大正門",
-      "delay_seconds": 3.0,
+      "actual_time": "2026-12-03T12:49:32+09:00",
+      "busroute": "Ii64",
+      "busstop": "グランド坂下",
+      "delay_seconds": 152.0,
       "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-03T12:49:32+09:00",
+      "busroute": "Ki11Kou",
+      "busstop": "夢の島",
+      "delay_seconds": 152.0,
+      "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     }
   ]
