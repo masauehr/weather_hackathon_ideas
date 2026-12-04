@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T04:50:06.540029",
-  "total_observations": 2843469,
-  "observations_with_weather": 2839148,
+  "generated_at": "2026-12-05T05:20:13.531288",
+  "total_observations": 2843472,
+  "observations_with_weather": 2839151,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-04 23:41:30.925344",
+  "period_end": "2026-12-05 05:16:20.525788",
   "delay_seconds": {
     "mean": 193.0,
     "median": 106.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2834780,
-    "rows_total": 2839148,
+    "rows_with_precipitation_data": 2834783,
+    "rows_total": 2839151,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -400,9 +400,39 @@
       "n": 73366,
       "mean_delay": 245.09294496088106,
       "n_rain": 0
+    },
+    {
+      "date": "2026-12-05",
+      "n": 3,
+      "mean_delay": 23.333333333333332,
+      "n_rain": 0
     }
   ],
   "latest_observations": [
+    {
+      "actual_time": "2026-12-05T05:15:12+09:00",
+      "busroute": "Ichi01",
+      "busstop": "市場前駅前",
+      "delay_seconds": 72.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-05T05:07:02+09:00",
+      "busroute": "Ichi01",
+      "busstop": "国立がん研究センター前",
+      "delay_seconds": 2.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-05T05:04:56+09:00",
+      "busroute": "Ichi01",
+      "busstop": "築地五丁目",
+      "delay_seconds": -4.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
     {
       "actual_time": "2026-12-04T23:40:43+09:00",
       "busroute": "T02",
@@ -417,30 +447,6 @@
       "busstop": "伝通院前",
       "delay_seconds": 175.0,
       "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-04T23:30:37+09:00",
-      "busroute": "T02",
-      "busstop": "真砂坂上",
-      "delay_seconds": 157.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-04T23:29:39+09:00",
-      "busroute": "T02",
-      "busstop": "新大塚",
-      "delay_seconds": 1719.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-04T23:25:51+09:00",
-      "busroute": "Mon19",
-      "busstop": "東雲駅前",
-      "delay_seconds": 231.0,
-      "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     }
   ]
