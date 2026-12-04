@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-04T19:17:51.840091",
-  "total_observations": 2831295,
-  "observations_with_weather": 2826974,
+  "generated_at": "2026-12-04T19:47:58.385195",
+  "total_observations": 2834015,
+  "observations_with_weather": 2829694,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-04 19:17:22.710466",
+  "period_end": "2026-12-04 19:47:51.935859",
   "delay_seconds": {
-    "mean": 192.6,
+    "mean": 192.7,
     "median": 106.0,
     "max": 25119.0,
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2822606,
-    "rows_total": 2826974,
+    "rows_with_precipitation_data": 2825326,
+    "rows_total": 2829694,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -397,49 +397,49 @@
     },
     {
       "date": "2026-12-04",
-      "n": 61192,
-      "mean_delay": 237.13049091384494,
+      "n": 63912,
+      "mean_delay": 239.0153492301915,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-04T19:17:04+09:00",
-      "busroute": "Ue69",
-      "busstop": "新宿区社会福祉協議会前",
-      "delay_seconds": 4.0,
-      "amedas_station": "東京",
+      "actual_time": "2026-12-04T19:47:35+09:00",
+      "busroute": "Ume70",
+      "busstop": "青梅警察署前",
+      "delay_seconds": 95.0,
+      "amedas_station": "青梅",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-04T19:17:04+09:00",
-      "busroute": "Ii64",
-      "busstop": "九段下",
-      "delay_seconds": 4.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-04T19:17:04+09:00",
+      "actual_time": "2026-12-04T19:47:34+09:00",
       "busroute": "Kusa63",
-      "busstop": "池袋駅東口",
-      "delay_seconds": 4.0,
+      "busstop": "千駄木三丁目",
+      "delay_seconds": 94.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-04T19:17:04+09:00",
-      "busroute": "Rinkai28-1",
-      "busstop": "葛西臨海公園駅前",
-      "delay_seconds": 4.0,
-      "amedas_station": "江戸川臨海",
+      "actual_time": "2026-12-04T19:47:34+09:00",
+      "busroute": "Ou78",
+      "busstop": "大和町",
+      "delay_seconds": 94.0,
+      "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-04T19:17:03+09:00",
-      "busroute": "Nishiki37",
-      "busstop": "八広三丁目",
-      "delay_seconds": 3.0,
+      "actual_time": "2026-12-04T19:47:34+09:00",
+      "busroute": "Shiro61",
+      "busstop": "市谷仲之町交差点",
+      "delay_seconds": 154.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-04T19:47:33+09:00",
+      "busroute": "Ou40Kou",
+      "busstop": "西巣鴨",
+      "delay_seconds": 1593.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
