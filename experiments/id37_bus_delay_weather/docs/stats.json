@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T10:51:32.501917",
-  "total_observations": 2867120,
-  "observations_with_weather": 2862799,
+  "generated_at": "2026-12-05T11:21:39.617063",
+  "total_observations": 2870168,
+  "observations_with_weather": 2865847,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-05 10:47:44.725767",
+  "period_end": "2026-12-05 11:18:22.828993",
   "delay_seconds": {
     "mean": 192.4,
     "median": 106.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2858431,
-    "rows_total": 2862799,
+    "rows_with_precipitation_data": 2861479,
+    "rows_total": 2865847,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -403,50 +403,50 @@
     },
     {
       "date": "2026-12-05",
-      "n": 23651,
-      "mean_delay": 117.79895141854468,
+      "n": 26699,
+      "mean_delay": 123.43226338065097,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-05T10:47:04+09:00",
-      "busroute": "Kusa64",
-      "busstop": "上池袋四丁目",
-      "delay_seconds": 124.0,
+      "actual_time": "2026-12-05T11:18:06+09:00",
+      "busroute": "Ume70",
+      "busstop": "瑞穂第一小学校前",
+      "delay_seconds": 1626.0,
+      "amedas_station": "青梅",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-05T11:18:04+09:00",
+      "busroute": "Kusa41",
+      "busstop": "東日暮里四丁目",
+      "delay_seconds": 244.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-05T10:47:04+09:00",
-      "busroute": "Ta87",
-      "busstop": "恵比寿二丁目",
+      "actual_time": "2026-12-05T11:18:04+09:00",
+      "busroute": "Shiro61",
+      "busstop": "花園町",
+      "delay_seconds": 304.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-05T11:18:04+09:00",
+      "busroute": "Shina99",
+      "busstop": "東京出入国在留管理局前",
       "delay_seconds": 4.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-05T10:47:03+09:00",
-      "busroute": "Kusa64",
-      "busstop": "浅草六丁目",
-      "delay_seconds": 3.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-05T10:47:03+09:00",
-      "busroute": "Ume70",
-      "busstop": "仲町",
-      "delay_seconds": 483.0,
+      "actual_time": "2026-12-05T11:18:04+09:00",
+      "busroute": "Ume76Hei",
+      "busstop": "梅郷",
+      "delay_seconds": 64.0,
       "amedas_station": "青梅",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-05T10:47:02+09:00",
-      "busroute": "Haya81",
-      "busstop": "千駄ヶ谷二丁目",
-      "delay_seconds": 242.0,
-      "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
   ]
