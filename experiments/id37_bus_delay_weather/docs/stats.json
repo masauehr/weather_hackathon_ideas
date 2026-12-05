@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T05:26:06.398446",
-  "total_observations": 2927801,
-  "observations_with_weather": 2923480,
+  "generated_at": "2026-12-06T05:56:13.342429",
+  "total_observations": 2927807,
+  "observations_with_weather": 2923486,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-05 23:37:35.939490",
+  "period_end": "2026-12-06 05:53:06.559522",
   "delay_seconds": {
     "mean": 192.8,
     "median": 106.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2919112,
-    "rows_total": 2923480,
+    "rows_with_precipitation_data": 2919118,
+    "rows_total": 2923486,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -406,47 +406,53 @@
       "n": 84332,
       "mean_delay": 185.72428022577432,
       "n_rain": 0
+    },
+    {
+      "date": "2026-12-06",
+      "n": 6,
+      "mean_delay": 67.16666666666667,
+      "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-05T23:36:33+09:00",
+      "actual_time": "2026-12-06T05:52:21+09:00",
+      "busroute": "Ou78",
+      "busstop": "野方二丁目",
+      "delay_seconds": 261.0,
+      "amedas_station": "練馬",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-06T05:52:05+09:00",
       "busroute": "T02",
-      "busstop": "茗荷谷駅前",
-      "delay_seconds": 273.0,
+      "busstop": "大塚二丁目",
+      "delay_seconds": 5.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-05T23:30:26+09:00",
-      "busroute": "T02",
-      "busstop": "富坂上",
-      "delay_seconds": 146.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-05T23:29:01+09:00",
-      "busroute": "Ryou28",
-      "busstop": "宇喜田",
-      "delay_seconds": 481.0,
+      "actual_time": "2026-12-06T05:51:24+09:00",
+      "busroute": "Kame26",
+      "busstop": "京葉交差点",
+      "delay_seconds": 24.0,
       "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-05T23:26:03+09:00",
-      "busroute": "T02",
-      "busstop": "真砂坂上",
-      "delay_seconds": 123.0,
-      "amedas_station": "東京",
+      "actual_time": "2026-12-06T05:47:27+09:00",
+      "busroute": "Kame26",
+      "busstop": "松江",
+      "delay_seconds": 27.0,
+      "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-05T23:25:33+09:00",
-      "busroute": "T02",
-      "busstop": "大塚四丁目",
-      "delay_seconds": 273.0,
-      "amedas_station": "東京",
+      "actual_time": "2026-12-06T05:47:24+09:00",
+      "busroute": "Ou78",
+      "busstop": "高円寺体育館前",
+      "delay_seconds": 84.0,
+      "amedas_station": "練馬",
       "precipitation10m_mm": 0.0
     }
   ]
