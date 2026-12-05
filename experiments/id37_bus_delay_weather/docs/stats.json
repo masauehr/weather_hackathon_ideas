@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-05T17:23:13.963866",
-  "total_observations": 2906493,
-  "observations_with_weather": 2902172,
+  "generated_at": "2026-12-05T17:53:21.109109",
+  "total_observations": 2909626,
+  "observations_with_weather": 2905305,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-05 17:20:59.641559",
+  "period_end": "2026-12-05 17:51:33.905282",
   "delay_seconds": {
-    "mean": 192.6,
+    "mean": 192.7,
     "median": 106.0,
     "max": 25119.0,
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2897804,
-    "rows_total": 2902172,
+    "rows_with_precipitation_data": 2900937,
+    "rows_total": 2905305,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -403,49 +403,49 @@
     },
     {
       "date": "2026-12-05",
-      "n": 63024,
-      "mean_delay": 173.18716679360244,
+      "n": 66157,
+      "mean_delay": 177.34468007920552,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-05T17:20:33+09:00",
-      "busroute": "Aki26",
-      "busstop": "久松町",
-      "delay_seconds": 213.0,
+      "actual_time": "2026-12-05T17:51:05+09:00",
+      "busroute": "Kuro77",
+      "busstop": "白金台五丁目",
+      "delay_seconds": 485.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-05T17:20:33+09:00",
-      "busroute": "Shiro61",
-      "busstop": "下落合三丁目",
-      "delay_seconds": 273.0,
+      "actual_time": "2026-12-05T17:51:04+09:00",
+      "busroute": "Rinkai28-2",
+      "busstop": "臨海車庫",
+      "delay_seconds": 4.0,
+      "amedas_station": "江戸川臨海",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-05T17:51:03+09:00",
+      "busroute": "Ou41",
+      "busstop": "新田一丁目",
+      "delay_seconds": 3.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-05T17:20:33+09:00",
-      "busroute": "I92",
-      "busstop": "都立産業技術高専品川キャンパス前",
-      "delay_seconds": 153.0,
-      "amedas_station": "羽田",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-05T17:20:32+09:00",
-      "busroute": "Kusa24",
-      "busstop": "東駒形一丁目",
-      "delay_seconds": 272.0,
+      "actual_time": "2026-12-05T17:51:03+09:00",
+      "busroute": "Ue23",
+      "busstop": "十間橋",
+      "delay_seconds": 3.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-05T17:20:32+09:00",
-      "busroute": "T05-1",
-      "busstop": "はるみらい前",
-      "delay_seconds": 752.0,
+      "actual_time": "2026-12-05T17:51:03+09:00",
+      "busroute": "Kusa63",
+      "busstop": "浅草公園六区",
+      "delay_seconds": 3.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
