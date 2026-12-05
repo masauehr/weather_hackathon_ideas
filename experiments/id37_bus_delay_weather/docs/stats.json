@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-05T20:54:03.770223",
-  "total_observations": 2923366,
-  "observations_with_weather": 2919045,
+  "generated_at": "2026-12-05T21:24:10.899150",
+  "total_observations": 2924911,
+  "observations_with_weather": 2920590,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-05 20:49:47.810532",
+  "period_end": "2026-12-05 21:20:20.958498",
   "delay_seconds": {
-    "mean": 192.7,
+    "mean": 192.8,
     "median": 106.0,
     "max": 25119.0,
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2914677,
-    "rows_total": 2919045,
+    "rows_with_precipitation_data": 2916222,
+    "rows_total": 2920590,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -403,50 +403,50 @@
     },
     {
       "date": "2026-12-05",
-      "n": 79897,
-      "mean_delay": 182.63298997459228,
+      "n": 81442,
+      "mean_delay": 183.6916455882714,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-05T20:49:05+09:00",
-      "busroute": "Shina93",
-      "busstop": "白金小学校前",
-      "delay_seconds": 185.0,
+      "actual_time": "2026-12-05T21:20:04+09:00",
+      "busroute": "Kusa63",
+      "busstop": "上池袋一丁目",
+      "delay_seconds": 964.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-05T20:49:04+09:00",
-      "busroute": "Shina98",
-      "busstop": "楽水橋（品川車庫入口）",
-      "delay_seconds": 124.0,
+      "actual_time": "2026-12-05T21:20:04+09:00",
+      "busroute": "Shiro61",
+      "busstop": "市ヶ谷富久町",
+      "delay_seconds": 244.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-05T20:49:03+09:00",
-      "busroute": "Kuro77",
-      "busstop": "天現寺橋",
-      "delay_seconds": 183.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-05T20:49:03+09:00",
-      "busroute": "Higashi42-2",
-      "busstop": "泪橋",
-      "delay_seconds": 303.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-05T20:49:03+09:00",
-      "busroute": "Hashi63",
-      "busstop": "大久保二丁目",
+      "actual_time": "2026-12-05T21:20:03+09:00",
+      "busroute": "Ue69",
+      "busstop": "高田馬場駅前",
       "delay_seconds": 3.0,
       "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-05T21:20:03+09:00",
+      "busroute": "Ou78",
+      "busstop": "高円寺体育館前",
+      "delay_seconds": 123.0,
+      "amedas_station": "練馬",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-05T21:20:03+09:00",
+      "busroute": "Nishiki27-2",
+      "busstop": "小岩駅前",
+      "delay_seconds": 3.0,
+      "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     }
   ]
