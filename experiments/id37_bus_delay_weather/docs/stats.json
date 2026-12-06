@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T17:59:06.237826",
-  "total_observations": 2984136,
-  "observations_with_weather": 2979815,
+  "generated_at": "2026-12-06T18:29:13.841239",
+  "total_observations": 2986658,
+  "observations_with_weather": 2982337,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-06 17:57:18.123209",
+  "period_end": "2026-12-06 18:27:54.154961",
   "delay_seconds": {
     "mean": 192.1,
     "median": 106.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2975447,
-    "rows_total": 2979815,
+    "rows_with_precipitation_data": 2977969,
+    "rows_total": 2982337,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -409,49 +409,49 @@
     },
     {
       "date": "2026-12-06",
-      "n": 56335,
-      "mean_delay": 153.98707730540517,
+      "n": 58857,
+      "mean_delay": 155.66092393428139,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-06T17:57:04+09:00",
-      "busroute": "Ue46",
-      "busstop": "浅草一丁目",
-      "delay_seconds": 64.0,
+      "actual_time": "2026-12-06T18:27:34+09:00",
+      "busroute": "Ume76Kou",
+      "busstop": "成木五丁目自治会館前",
+      "delay_seconds": 154.0,
+      "amedas_station": "飯能",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-06T18:27:34+09:00",
+      "busroute": "Ou49",
+      "busstop": "環七新田",
+      "delay_seconds": 34.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-06T17:57:03+09:00",
-      "busroute": "Haya81",
-      "busstop": "若松町",
-      "delay_seconds": 483.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-06T17:57:03+09:00",
-      "busroute": "Ue26",
-      "busstop": "上野桜木",
-      "delay_seconds": 183.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-06T17:57:03+09:00",
-      "busroute": "Nishikatsu27",
-      "busstop": "紅葉川高校前",
-      "delay_seconds": 63.0,
+      "actual_time": "2026-12-06T18:27:31+09:00",
+      "busroute": "Nari10Shutsunyuu",
+      "busstop": "枝川",
+      "delay_seconds": 211.0,
       "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-06T17:57:03+09:00",
-      "busroute": "Ou49",
-      "busstop": "鹿浜三丁目",
-      "delay_seconds": 183.0,
+      "actual_time": "2026-12-06T18:27:31+09:00",
+      "busroute": "Kusa39",
+      "busstop": "向島二丁目",
+      "delay_seconds": 31.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-06T18:27:31+09:00",
+      "busroute": "Ue58",
+      "busstop": "根津神社入口",
+      "delay_seconds": 91.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
