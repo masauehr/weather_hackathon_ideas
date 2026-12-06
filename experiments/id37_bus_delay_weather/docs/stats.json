@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T18:59:21.256996",
-  "total_observations": 2988995,
-  "observations_with_weather": 2984674,
+  "generated_at": "2026-12-06T19:29:28.239164",
+  "total_observations": 2991133,
+  "observations_with_weather": 2986812,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-06 18:58:27.102383",
+  "period_end": "2026-12-06 19:29:01.780893",
   "delay_seconds": {
     "mean": 192.1,
     "median": 106.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2980306,
-    "rows_total": 2984674,
+    "rows_with_precipitation_data": 2982444,
+    "rows_total": 2986812,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -409,50 +409,50 @@
     },
     {
       "date": "2026-12-06",
-      "n": 61194,
-      "mean_delay": 156.91892996045365,
+      "n": 63332,
+      "mean_delay": 158.50438956609614,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-06T18:58:04+09:00",
-      "busroute": "Ike86",
-      "busstop": "千登世橋",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-12-06T19:28:34+09:00",
+      "busroute": "Shina91",
+      "busstop": "昭和橋",
+      "delay_seconds": 94.0,
+      "amedas_station": "羽田",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-06T19:28:34+09:00",
+      "busroute": "Kusa63",
+      "busstop": "荒川四丁目",
+      "delay_seconds": 94.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-06T18:58:04+09:00",
-      "busroute": "Ou41",
-      "busstop": "豊島八丁目",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-12-06T19:28:34+09:00",
+      "busroute": "Hata44",
+      "busstop": "尾竹橋",
+      "delay_seconds": 34.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-06T18:58:04+09:00",
-      "busroute": "Ume74Otsu",
-      "busstop": "住吉神社前",
-      "delay_seconds": 124.0,
-      "amedas_station": "青梅",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-06T18:58:03+09:00",
-      "busroute": "Kita47",
-      "busstop": "平野町",
-      "delay_seconds": 63.0,
+      "actual_time": "2026-12-06T19:28:34+09:00",
+      "busroute": "Ue46",
+      "busstop": "南千住四丁目",
+      "delay_seconds": 34.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-06T18:58:03+09:00",
-      "busroute": "Shina96",
-      "busstop": "品川駅港南口",
-      "delay_seconds": 3.0,
-      "amedas_station": "東京",
+      "actual_time": "2026-12-06T19:28:33+09:00",
+      "busroute": "Shibu66",
+      "busstop": "梅里中央公園入口",
+      "delay_seconds": 93.0,
+      "amedas_station": "練馬",
       "precipitation10m_mm": 0.0
     }
   ]
