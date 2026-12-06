@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-06T11:27:31.093576",
-  "total_observations": 2948051,
-  "observations_with_weather": 2943730,
+  "generated_at": "2026-12-06T11:57:38.380351",
+  "total_observations": 2950817,
+  "observations_with_weather": 2946496,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-06 11:24:24.372481",
+  "period_end": "2026-12-06 11:55:01.151501",
   "delay_seconds": {
-    "mean": 192.3,
+    "mean": 192.2,
     "median": 106.0,
     "max": 25119.0,
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 2939362,
-    "rows_total": 2943730,
+    "rows_with_precipitation_data": 2942128,
+    "rows_total": 2946496,
     "rows_with_rain_detected": 67147
   },
   "daily": [
@@ -409,50 +409,50 @@
     },
     {
       "date": "2026-12-06",
-      "n": 20250,
-      "mean_delay": 113.41713580246913,
+      "n": 23016,
+      "mean_delay": 117.0019551616267,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-06T11:24:06+09:00",
-      "busroute": "Cha07",
-      "busstop": "竜岡門",
-      "delay_seconds": 6.0,
+      "actual_time": "2026-12-06T11:54:35+09:00",
+      "busroute": "Shina96",
+      "busstop": "東京海洋大学本部前",
+      "delay_seconds": 155.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-06T11:24:04+09:00",
-      "busroute": "Ii64",
-      "busstop": "グランド坂下",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-12-06T11:54:34+09:00",
+      "busroute": "Ike86",
+      "busstop": "早大理工前",
+      "delay_seconds": 94.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-06T11:24:04+09:00",
-      "busroute": "Shina98",
-      "busstop": "大田市場北",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-12-06T11:54:34+09:00",
+      "busroute": "Kusa64",
+      "busstop": "上池袋四丁目",
+      "delay_seconds": 34.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-06T11:54:34+09:00",
+      "busroute": "Kusa64",
+      "busstop": "新三河島駅前",
+      "delay_seconds": 34.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-06T11:54:32+09:00",
+      "busroute": "Shina93",
+      "busstop": "都立産業技術高専品川キャンパス前",
+      "delay_seconds": -28.0,
       "amedas_station": "羽田",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-06T11:24:04+09:00",
-      "busroute": "Ou40Shutsunyuu",
-      "busstop": "北車庫前",
-      "delay_seconds": 4.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-06T11:24:03+09:00",
-      "busroute": "Hashi63",
-      "busstop": "納戸町",
-      "delay_seconds": 3.0,
-      "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
   ]
