@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-07T15:07:13.327051",
-  "total_observations": 3046590,
-  "observations_with_weather": 3042269,
+  "generated_at": "2026-12-07T15:37:20.296659",
+  "total_observations": 3049766,
+  "observations_with_weather": 3045445,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-07 15:05:26.560356",
+  "period_end": "2026-12-07 15:35:55.513026",
   "delay_seconds": {
-    "mean": 192.4,
+    "mean": 192.5,
     "median": 106.0,
     "max": 25119.0,
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 3037901,
-    "rows_total": 3042269,
-    "rows_with_rain_detected": 69185
+    "rows_with_precipitation_data": 3041077,
+    "rows_total": 3045445,
+    "rows_with_rain_detected": 69968
   },
   "daily": [
     {
@@ -415,50 +415,50 @@
     },
     {
       "date": "2026-12-07",
-      "n": 47124,
-      "mean_delay": 207.91887361005007,
-      "n_rain": 2038
+      "n": 50300,
+      "mean_delay": 209.53077534791254,
+      "n_rain": 2821
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-07T15:05:05+09:00",
-      "busroute": "Shina97",
-      "busstop": "新宿一丁目(しんじゅくいっちょうめ)",
-      "delay_seconds": 5.0,
+      "actual_time": "2026-12-07T15:35:33+09:00",
+      "busroute": "Kusa64",
+      "busstop": "飛鳥山",
+      "delay_seconds": 33.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-07T15:05:04+09:00",
-      "busroute": "Ii64",
-      "busstop": "小滝橋車庫前",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-12-07T15:35:33+09:00",
+      "busroute": "Kusa63",
+      "busstop": "西巣鴨",
+      "delay_seconds": 93.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-07T15:05:04+09:00",
-      "busroute": "T05-2",
-      "busstop": "銀座四丁目",
-      "delay_seconds": 4.0,
-      "amedas_station": "東京",
+      "actual_time": "2026-12-07T15:35:32+09:00",
+      "busroute": "Shinko22",
+      "busstop": "京葉交差点",
+      "delay_seconds": 92.0,
+      "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-07T15:05:03+09:00",
-      "busroute": "Cha51",
-      "busstop": "順天堂病院前",
-      "delay_seconds": 363.0,
-      "amedas_station": "東京",
+      "actual_time": "2026-12-07T15:35:32+09:00",
+      "busroute": "You20",
+      "busstop": "東砂二丁目",
+      "delay_seconds": 32.0,
+      "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-07T15:05:03+09:00",
-      "busroute": "Ta87",
-      "busstop": "三田五丁目",
-      "delay_seconds": 123.0,
-      "amedas_station": "東京",
+      "actual_time": "2026-12-07T15:35:32+09:00",
+      "busroute": "Kame24",
+      "busstop": "東砂五丁目",
+      "delay_seconds": 32.0,
+      "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     }
   ]
