@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T09:06:53.230491",
-  "total_observations": 3091853,
-  "observations_with_weather": 3087532,
+  "generated_at": "2026-12-08T09:37:01.218232",
+  "total_observations": 3096030,
+  "observations_with_weather": 3091709,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-08 09:02:37.630008",
+  "period_end": "2026-12-08 09:33:12.675466",
   "delay_seconds": {
     "mean": 192.6,
     "median": 106.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 3083164,
-    "rows_total": 3087532,
+    "rows_with_precipitation_data": 3087341,
+    "rows_total": 3091709,
     "rows_with_rain_detected": 72813
   },
   "daily": [
@@ -421,49 +421,49 @@
     },
     {
       "date": "2026-12-08",
-      "n": 20574,
-      "mean_delay": 156.03538446583067,
+      "n": 24751,
+      "mean_delay": 157.1779726071674,
       "n_rain": 455
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-08T09:02:05+09:00",
+      "actual_time": "2026-12-08T09:32:35+09:00",
       "busroute": "Shina98",
-      "busstop": "東京税関大井出張所前",
-      "delay_seconds": 185.0,
-      "amedas_station": "羽田",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-08T09:02:05+09:00",
-      "busroute": "T05-1",
-      "busstop": "勝どき駅前",
-      "delay_seconds": 125.0,
+      "busstop": "天王洲橋",
+      "delay_seconds": 215.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-08T09:02:04+09:00",
-      "busroute": "Hashi86",
-      "busstop": "目黒駅前",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-12-08T09:32:34+09:00",
+      "busroute": "Shina93",
+      "busstop": "高輪三丁目",
+      "delay_seconds": 754.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-08T09:02:04+09:00",
-      "busroute": "Shina97",
-      "busstop": "青山一丁目駅前",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-12-08T09:32:33+09:00",
+      "busroute": "Ou40Kou",
+      "busstop": "西巣鴨",
+      "delay_seconds": 153.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-08T09:02:04+09:00",
-      "busroute": "Shibu66",
-      "busstop": "南初台",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-12-08T09:32:33+09:00",
+      "busroute": "Nishiki37",
+      "busstop": "押上三丁目",
+      "delay_seconds": 93.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-08T09:32:33+09:00",
+      "busroute": "Kita47",
+      "busstop": "島根町",
+      "delay_seconds": 93.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
