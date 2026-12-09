@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T11:20:45.969429",
-  "total_observations": 3163308,
-  "observations_with_weather": 3158987,
+  "generated_at": "2026-12-09T11:50:53.304277",
+  "total_observations": 3165843,
+  "observations_with_weather": 3161522,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-09 11:20:30.960396",
+  "period_end": "2026-12-09 11:45:55.325823",
   "delay_seconds": {
     "mean": 192.8,
     "median": 106.0,
@@ -12,9 +12,9 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 3154619,
-    "rows_total": 3158987,
-    "rows_with_rain_detected": 75271
+    "rows_with_precipitation_data": 3157154,
+    "rows_total": 3161522,
+    "rows_with_rain_detected": 76104
   },
   "daily": [
     {
@@ -427,49 +427,49 @@
     },
     {
       "date": "2026-12-09",
-      "n": 23495,
-      "mean_delay": 209.6577144073207,
-      "n_rain": 2458
+      "n": 26030,
+      "mean_delay": 209.3589320015367,
+      "n_rain": 3291
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-09T11:20:05+09:00",
-      "busroute": "Hama95",
-      "busstop": "芝浦二丁目",
-      "delay_seconds": 305.0,
+      "actual_time": "2026-12-09T11:45:35+09:00",
+      "busroute": "Shina93",
+      "busstop": "白金小学校前",
+      "delay_seconds": 335.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-09T11:20:05+09:00",
-      "busroute": "Ume74Kou",
-      "busstop": "青梅総合高校入口",
-      "delay_seconds": 185.0,
-      "amedas_station": "青梅",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-09T11:20:05+09:00",
-      "busroute": "Shina98",
-      "busstop": "品川駅港南口",
-      "delay_seconds": 5.0,
+      "actual_time": "2026-12-09T11:45:34+09:00",
+      "busroute": "Hashi86",
+      "busstop": "天現寺橋",
+      "delay_seconds": 154.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-09T11:20:05+09:00",
-      "busroute": "Nishiki40",
-      "busstop": "墨田区曳舟文化センター前",
-      "delay_seconds": 65.0,
+      "actual_time": "2026-12-09T11:45:34+09:00",
+      "busroute": "I92",
+      "busstop": "大井消防署八潮出張所前",
+      "delay_seconds": 94.0,
+      "amedas_station": "羽田",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-09T11:45:34+09:00",
+      "busroute": "Higashi43",
+      "busstop": "駒込病院前",
+      "delay_seconds": 274.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-09T11:20:04+09:00",
-      "busroute": "Taka71",
-      "busstop": "高田馬場駅前",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-12-09T11:45:34+09:00",
+      "busroute": "Kusa64",
+      "busstop": "上池袋四丁目",
+      "delay_seconds": 214.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
