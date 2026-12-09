@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-09T17:27:04.133176",
-  "total_observations": 3199955,
-  "observations_with_weather": 3195634,
+  "generated_at": "2026-12-09T19:05:33.193799",
+  "total_observations": 3200489,
+  "observations_with_weather": 3196168,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-09 17:16:23.210140",
+  "period_end": "2026-12-09 19:04:27.817867",
   "delay_seconds": {
-    "mean": 193.2,
+    "mean": 193.3,
     "median": 106.0,
     "max": 25119.0,
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 3191266,
-    "rows_total": 3195634,
+    "rows_with_precipitation_data": 3191800,
+    "rows_total": 3196168,
     "rows_with_rain_detected": 79059
   },
   "daily": [
@@ -427,49 +427,49 @@
     },
     {
       "date": "2026-12-09",
-      "n": 60142,
-      "mean_delay": 222.4222007914602,
+      "n": 60676,
+      "mean_delay": 223.33594831564375,
       "n_rain": 6246
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-09T17:16:05+09:00",
-      "busroute": "Higashi42-2",
-      "busstop": "浅草七丁目",
-      "delay_seconds": 65.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-09T17:16:05+09:00",
-      "busroute": "T05-2",
-      "busstop": "有明テニスの森",
-      "delay_seconds": 965.0,
+      "actual_time": "2026-12-09T19:04:04+09:00",
+      "busroute": "Rinkai28-1",
+      "busstop": "江戸川臨海郵便局前",
+      "delay_seconds": 124.0,
       "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-09T17:16:04+09:00",
-      "busroute": "Ou55",
-      "busstop": "豊島七丁目南",
+      "actual_time": "2026-12-09T19:04:04+09:00",
+      "busroute": "I92",
+      "busstop": "八潮北",
+      "delay_seconds": 124.0,
+      "amedas_station": "羽田",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-09T19:04:04+09:00",
+      "busroute": "Shuku91",
+      "busstop": "杏林大学杉並病院前",
+      "delay_seconds": 184.0,
+      "amedas_station": "世田谷",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-09T19:04:04+09:00",
+      "busroute": "Ue01",
+      "busstop": "竜岡門",
       "delay_seconds": 184.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-09T17:16:03+09:00",
-      "busroute": "Kusa39",
-      "busstop": "葛飾警察署前",
-      "delay_seconds": 3.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-09T17:16:03+09:00",
-      "busroute": "Higashi42-2",
-      "busstop": "東浅草",
-      "delay_seconds": 3.0,
+      "actual_time": "2026-12-09T19:04:04+09:00",
+      "busroute": "Ou78",
+      "busstop": "大和町",
+      "delay_seconds": 124.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
