@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-10T14:55:03.423939",
-  "total_observations": 3253701,
-  "observations_with_weather": 3249380,
+  "generated_at": "2026-12-10T15:25:11.247176",
+  "total_observations": 3256862,
+  "observations_with_weather": 3252541,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-10 14:51:18.426360",
+  "period_end": "2026-12-10 15:21:52.979446",
   "delay_seconds": {
-    "mean": 193.4,
+    "mean": 193.5,
     "median": 106.0,
     "max": 25119.0,
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 3245012,
-    "rows_total": 3249380,
-    "rows_with_rain_detected": 81291
+    "rows_with_precipitation_data": 3248173,
+    "rows_total": 3252541,
+    "rows_with_rain_detected": 81683
   },
   "daily": [
     {
@@ -433,51 +433,51 @@
     },
     {
       "date": "2026-12-10",
-      "n": 44726,
-      "mean_delay": 190.86728077628226,
-      "n_rain": 1713
+      "n": 47887,
+      "mean_delay": 195.94349197068098,
+      "n_rain": 2105
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-10T14:51:06+09:00",
-      "busroute": "T05-1",
-      "busstop": "勝どき駅前",
-      "delay_seconds": 1266.0,
+      "actual_time": "2026-12-10T15:21:34+09:00",
+      "busroute": "Ou55",
+      "busstop": "ハートアイランド南",
+      "delay_seconds": 334.0,
       "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
+      "precipitation10m_mm": 0.5
     },
     {
-      "actual_time": "2026-12-10T14:51:06+09:00",
-      "busroute": "Ume70",
-      "busstop": "三ツ橋",
-      "delay_seconds": 126.0,
-      "amedas_station": "所沢",
-      "precipitation10m_mm": 0.0
+      "actual_time": "2026-12-10T15:21:34+09:00",
+      "busroute": "T05-1",
+      "busstop": "数寄屋橋",
+      "delay_seconds": 1414.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.5
     },
     {
-      "actual_time": "2026-12-10T14:51:03+09:00",
-      "busroute": "Ume76Kou",
-      "busstop": "青梅市役所前",
-      "delay_seconds": 123.0,
-      "amedas_station": "青梅",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-10T14:51:03+09:00",
-      "busroute": "Nishikatsu27",
-      "busstop": "臨海町一丁目",
-      "delay_seconds": 63.0,
+      "actual_time": "2026-12-10T15:21:32+09:00",
+      "busroute": "Rinkai28-1",
+      "busstop": "葛西工科高校前",
+      "delay_seconds": 92.0,
       "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-10T14:51:03+09:00",
-      "busroute": "Kusa64",
-      "busstop": "浅草六丁目",
-      "delay_seconds": 183.0,
-      "amedas_station": "東京",
+      "actual_time": "2026-12-10T15:21:32+09:00",
+      "busroute": "Ume74Kou",
+      "busstop": "青梅総合高校前",
+      "delay_seconds": 92.0,
+      "amedas_station": "青梅",
       "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-10T15:21:32+09:00",
+      "busroute": "Ta87",
+      "busstop": "慶応義塾大前",
+      "delay_seconds": 212.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.5
     }
   ]
 }
