@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T21:39:02.041746",
-  "total_observations": 3355967,
-  "observations_with_weather": 3351646,
+  "generated_at": "2026-12-11T22:09:09.617843",
+  "total_observations": 3357419,
+  "observations_with_weather": 3353098,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-11 21:34:19.508925",
+  "period_end": "2026-12-11 22:04:47.632672",
   "delay_seconds": {
     "mean": 194.9,
     "median": 107.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 3347272,
-    "rows_total": 3351646,
+    "rows_with_precipitation_data": 3348724,
+    "rows_total": 3353098,
     "rows_with_rain_detected": 89839
   },
   "daily": [
@@ -439,49 +439,49 @@
     },
     {
       "date": "2026-12-11",
-      "n": 84276,
-      "mean_delay": 226.2523138260003,
+      "n": 85728,
+      "mean_delay": 226.8925905188503,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-11T21:34:04+09:00",
-      "busroute": "Ue69",
-      "busstop": "高田馬場駅前",
-      "delay_seconds": 4.0,
+      "actual_time": "2026-12-11T22:04:35+09:00",
+      "busroute": "Higashi42-2",
+      "busstop": "浅草橋",
+      "delay_seconds": 155.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-11T21:34:03+09:00",
-      "busroute": "Ta87",
-      "busstop": "並木橋",
-      "delay_seconds": 363.0,
+      "actual_time": "2026-12-11T22:04:34+09:00",
+      "busroute": "Shina93",
+      "busstop": "白金台駅前",
+      "delay_seconds": 34.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-11T21:34:03+09:00",
+      "actual_time": "2026-12-11T22:04:34+09:00",
+      "busroute": "Shuku91",
+      "busstop": "成子坂下",
+      "delay_seconds": 94.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-11T22:04:34+09:00",
       "busroute": "T05-1",
-      "busstop": "ホテルマリナーズコート東京前",
-      "delay_seconds": 3.0,
+      "busstop": "数寄屋橋",
+      "delay_seconds": 94.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-11T21:34:03+09:00",
-      "busroute": "Ue58",
-      "busstop": "動坂下",
-      "delay_seconds": 183.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-11T21:34:03+09:00",
-      "busroute": "Ike65",
-      "busstop": "聖母病院入口",
-      "delay_seconds": 183.0,
+      "actual_time": "2026-12-11T22:04:33+09:00",
+      "busroute": "Ou78",
+      "busstop": "王子三丁目",
+      "delay_seconds": 393.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
