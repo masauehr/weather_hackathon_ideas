@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T13:52:28.419145",
-  "total_observations": 3311156,
-  "observations_with_weather": 3306835,
+  "generated_at": "2026-12-11T14:22:36.079977",
+  "total_observations": 3314140,
+  "observations_with_weather": 3309819,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-11 13:51:10.542705",
+  "period_end": "2026-12-11 14:21:41.668734",
   "delay_seconds": {
     "mean": 194.0,
     "median": 107.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 3302461,
-    "rows_total": 3306835,
+    "rows_with_precipitation_data": 3305445,
+    "rows_total": 3309819,
     "rows_with_rain_detected": 89839
   },
   "daily": [
@@ -439,49 +439,49 @@
     },
     {
       "date": "2026-12-11",
-      "n": 39465,
-      "mean_delay": 185.34161915621436,
+      "n": 42449,
+      "mean_delay": 187.45628872293813,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-11T13:50:35+09:00",
-      "busroute": "Ume77Kou",
-      "busstop": "ＪＡ西東京前",
-      "delay_seconds": 155.0,
+      "actual_time": "2026-12-11T14:21:05+09:00",
+      "busroute": "Ume70",
+      "busstop": "師岡町三丁目",
+      "delay_seconds": 845.0,
       "amedas_station": "青梅",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-11T13:50:34+09:00",
-      "busroute": "Rinkai28-1",
-      "busstop": "葛西南高校入口",
-      "delay_seconds": 1114.0,
+      "actual_time": "2026-12-11T14:21:04+09:00",
+      "busroute": "Shuku91",
+      "busstop": "新代田駅前",
+      "delay_seconds": 4.0,
+      "amedas_station": "世田谷",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-11T14:21:04+09:00",
+      "busroute": "Shina97",
+      "busstop": "信濃町駅前",
+      "delay_seconds": 364.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-11T14:21:04+09:00",
+      "busroute": "T05-2",
+      "busstop": "有明クリーンセンター前",
+      "delay_seconds": 604.0,
       "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-11T13:50:33+09:00",
-      "busroute": "Ue58",
-      "busstop": "根津神社入口",
-      "delay_seconds": 93.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-11T13:50:33+09:00",
-      "busroute": "Ue58",
-      "busstop": "江戸川橋",
-      "delay_seconds": 33.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-11T13:50:32+09:00",
-      "busroute": "Shina99",
-      "busstop": "港南中学校前",
-      "delay_seconds": 872.0,
+      "actual_time": "2026-12-11T14:21:04+09:00",
+      "busroute": "Kusa39",
+      "busstop": "本所吾妻橋",
+      "delay_seconds": 4.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
