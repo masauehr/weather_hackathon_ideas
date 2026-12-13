@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T13:54:40.467601",
-  "total_observations": 3432434,
-  "observations_with_weather": 3428113,
+  "generated_at": "2026-12-13T14:24:50.616833",
+  "total_observations": 3435243,
+  "observations_with_weather": 3430922,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-13 13:53:53.801059",
+  "period_end": "2026-12-13 14:24:29.371421",
   "delay_seconds": {
     "mean": 194.3,
     "median": 107.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 3423739,
-    "rows_total": 3428113,
+    "rows_with_precipitation_data": 3426548,
+    "rows_total": 3430922,
     "rows_with_rain_detected": 89839
   },
   "daily": [
@@ -451,50 +451,50 @@
     },
     {
       "date": "2026-12-13",
-      "n": 24894,
-      "mean_delay": 130.62725958062182,
+      "n": 27703,
+      "mean_delay": 136.89026459228242,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-13T13:53:34+09:00",
-      "busroute": "Ume01",
-      "busstop": "梅郷",
-      "delay_seconds": 34.0,
-      "amedas_station": "青梅",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-13T13:53:33+09:00",
-      "busroute": "Shina99",
-      "busstop": "港南大橋東詰",
-      "delay_seconds": 213.0,
+      "actual_time": "2026-12-13T14:24:04+09:00",
+      "busroute": "Ue69",
+      "busstop": "真砂坂上",
+      "delay_seconds": 964.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-13T13:53:33+09:00",
-      "busroute": "Hira28",
-      "busstop": "小松川一丁目アパート前",
-      "delay_seconds": 393.0,
+      "actual_time": "2026-12-13T14:24:04+09:00",
+      "busroute": "Ou55",
+      "busstop": "豊島七丁目南",
+      "delay_seconds": 4.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-13T14:24:04+09:00",
+      "busroute": "T05-2",
+      "busstop": "東京国際フォーラム前",
+      "delay_seconds": 844.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-13T14:24:03+09:00",
+      "busroute": "Aki26",
+      "busstop": "旧葛西橋",
+      "delay_seconds": 3.0,
       "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-13T13:53:32+09:00",
-      "busroute": "Kusa64",
-      "busstop": "荒川区役所前",
-      "delay_seconds": 332.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-13T13:53:32+09:00",
-      "busroute": "Kusa63",
-      "busstop": "荒川三丁目",
-      "delay_seconds": 212.0,
-      "amedas_station": "東京",
+      "actual_time": "2026-12-13T14:24:03+09:00",
+      "busroute": "Aki26",
+      "busstop": "葛西駅前",
+      "delay_seconds": 3.0,
+      "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     }
   ]
