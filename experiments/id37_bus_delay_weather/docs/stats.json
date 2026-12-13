@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T09:51:25.221059",
-  "total_observations": 3418830,
-  "observations_with_weather": 3414509,
+  "generated_at": "2026-12-13T10:21:33.180793",
+  "total_observations": 3421418,
+  "observations_with_weather": 3417097,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-13 09:48:23.832708",
+  "period_end": "2026-12-13 10:18:56.208272",
   "delay_seconds": {
     "mean": 194.4,
     "median": 107.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 3410135,
-    "rows_total": 3414509,
+    "rows_with_precipitation_data": 3412723,
+    "rows_total": 3417097,
     "rows_with_rain_detected": 89839
   },
   "daily": [
@@ -451,49 +451,49 @@
     },
     {
       "date": "2026-12-13",
-      "n": 11290,
-      "mean_delay": 95.881665190434,
+      "n": 13878,
+      "mean_delay": 102.0745784695201,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-13T09:48:05+09:00",
-      "busroute": "Shina93",
-      "busstop": "高輪警察署前",
-      "delay_seconds": 185.0,
+      "actual_time": "2026-12-13T10:18:35+09:00",
+      "busroute": "T05-1",
+      "busstop": "晴海ふ頭公園南",
+      "delay_seconds": 95.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-13T09:48:05+09:00",
-      "busroute": "Shina97",
-      "busstop": "青山いきいきプラザ入口",
-      "delay_seconds": 5.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-13T09:48:04+09:00",
-      "busroute": "Higashi42-2",
-      "busstop": "浅草橋駅前",
-      "delay_seconds": 4.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-13T09:48:04+09:00",
-      "busroute": "You12-1",
-      "busstop": "塩浜東",
-      "delay_seconds": 184.0,
+      "actual_time": "2026-12-13T10:18:35+09:00",
+      "busroute": "Chokkou03",
+      "busstop": "東京ビッグサイト東棟前",
+      "delay_seconds": 95.0,
       "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-13T09:48:03+09:00",
-      "busroute": "Ou49",
-      "busstop": "上沼田団地",
-      "delay_seconds": 3.0,
+      "actual_time": "2026-12-13T10:18:34+09:00",
+      "busroute": "Ike65",
+      "busstop": "江古田一丁目",
+      "delay_seconds": 94.0,
+      "amedas_station": "練馬",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-13T10:18:34+09:00",
+      "busroute": "Ou40Kou",
+      "busstop": "荒川土手",
+      "delay_seconds": -26.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-13T10:18:34+09:00",
+      "busroute": "Tan96",
+      "busstop": "二ノ橋",
+      "delay_seconds": 334.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
