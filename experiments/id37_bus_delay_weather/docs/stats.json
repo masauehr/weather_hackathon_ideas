@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T17:52:26.485791",
-  "total_observations": 3452151,
-  "observations_with_weather": 3447830,
+  "generated_at": "2026-12-13T18:38:09.769285",
+  "total_observations": 3454745,
+  "observations_with_weather": 3450424,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-13 17:49:31.818156",
+  "period_end": "2026-12-13 18:35:40.651089",
   "delay_seconds": {
     "mean": 194.6,
     "median": 107.0,
@@ -12,9 +12,9 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 3443456,
-    "rows_total": 3447830,
-    "rows_with_rain_detected": 92704
+    "rows_with_precipitation_data": 3446050,
+    "rows_total": 3450424,
+    "rows_with_rain_detected": 93331
   },
   "daily": [
     {
@@ -451,50 +451,50 @@
     },
     {
       "date": "2026-12-13",
-      "n": 44611,
-      "mean_delay": 180.03333258613347,
-      "n_rain": 2865
+      "n": 47205,
+      "mean_delay": 184.61296472831268,
+      "n_rain": 3492
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-13T17:49:05+09:00",
-      "busroute": "Ume76Hei",
-      "busstop": "和田町会館前",
-      "delay_seconds": 65.0,
-      "amedas_station": "青梅",
+      "actual_time": "2026-12-13T18:35:05+09:00",
+      "busroute": "Rinkai28-1",
+      "busstop": "古川親水公園",
+      "delay_seconds": 5.0,
+      "amedas_station": "江戸川臨海",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-13T17:49:04+09:00",
-      "busroute": "T05-1",
-      "busstop": "数寄屋橋",
-      "delay_seconds": 304.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.5
-    },
-    {
-      "actual_time": "2026-12-13T17:49:03+09:00",
-      "busroute": "Ue58",
-      "busstop": "関口一丁目",
-      "delay_seconds": 483.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.5
-    },
-    {
-      "actual_time": "2026-12-13T17:49:03+09:00",
+      "actual_time": "2026-12-13T18:35:04+09:00",
       "busroute": "Shina93",
-      "busstop": "昭和橋",
-      "delay_seconds": 183.0,
+      "busstop": "白金台五丁目",
+      "delay_seconds": 64.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-13T18:35:04+09:00",
+      "busroute": "Shina93",
+      "busstop": "新浜川橋",
+      "delay_seconds": 124.0,
       "amedas_station": "羽田",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-13T17:49:03+09:00",
-      "busroute": "Rinkai28-2",
-      "busstop": "総合レクリエーション公園前",
-      "delay_seconds": 183.0,
-      "amedas_station": "江戸川臨海",
+      "actual_time": "2026-12-13T18:35:04+09:00",
+      "busroute": "Kuro77",
+      "busstop": "西麻布",
+      "delay_seconds": 124.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-13T18:35:04+09:00",
+      "busroute": "Kusa63",
+      "busstop": "白山上",
+      "delay_seconds": 4.0,
+      "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
   ]
