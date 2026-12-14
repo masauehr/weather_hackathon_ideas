@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T10:46:52.712493",
-  "total_observations": 3489749,
-  "observations_with_weather": 3485428,
+  "generated_at": "2026-12-14T11:17:00.404304",
+  "total_observations": 3492977,
+  "observations_with_weather": 3488656,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-14 10:43:50.266596",
+  "period_end": "2026-12-14 11:14:21.386571",
   "delay_seconds": {
     "mean": 195.0,
     "median": 107.0,
@@ -12,9 +12,9 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 3481054,
-    "rows_total": 3485428,
-    "rows_with_rain_detected": 106846
+    "rows_with_precipitation_data": 3484282,
+    "rows_total": 3488656,
+    "rows_with_rain_detected": 107852
   },
   "daily": [
     {
@@ -457,49 +457,49 @@
     },
     {
       "date": "2026-12-14",
-      "n": 23641,
-      "mean_delay": 244.41199610845564,
-      "n_rain": 13024
+      "n": 26869,
+      "mean_delay": 242.52216308757303,
+      "n_rain": 14030
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-14T10:43:06+09:00",
-      "busroute": "You12-1",
-      "busstop": "昭和大学江東豊洲病院前",
-      "delay_seconds": 6.0,
+      "actual_time": "2026-12-14T11:13:34+09:00",
+      "busroute": "Rinkai28-1",
+      "busstop": "葛西工科高校前",
+      "delay_seconds": 34.0,
+      "amedas_station": "江戸川臨海",
+      "precipitation10m_mm": 0.5
+    },
+    {
+      "actual_time": "2026-12-14T11:13:33+09:00",
+      "busroute": "Sato48-2",
+      "busstop": "江北小学校前",
+      "delay_seconds": 273.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-14T10:43:05+09:00",
-      "busroute": "Ume76Hei",
-      "busstop": "梅郷",
-      "delay_seconds": 65.0,
+      "actual_time": "2026-12-14T11:13:33+09:00",
+      "busroute": "Ume76Kou",
+      "busstop": "滝成",
+      "delay_seconds": 93.0,
+      "amedas_station": "飯能",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-14T11:13:33+09:00",
+      "busroute": "Ume70",
+      "busstop": "平松",
+      "delay_seconds": 993.0,
       "amedas_station": "青梅",
       "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-14T10:43:04+09:00",
-      "busroute": "Shibu88",
-      "busstop": "青山学院前",
-      "delay_seconds": 124.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-14T10:43:03+09:00",
-      "busroute": "Ike86",
-      "busstop": "鳩森小学校西",
-      "delay_seconds": 123.0,
-      "amedas_station": "東京",
-      "precipitation10m_mm": 0.0
-    },
-    {
-      "actual_time": "2026-12-14T10:43:03+09:00",
-      "busroute": "Ou55",
-      "busstop": "王子駅前",
-      "delay_seconds": 3.0,
+      "actual_time": "2026-12-14T11:13:32+09:00",
+      "busroute": "Ue69",
+      "busstop": "湯島四丁目",
+      "delay_seconds": 32.0,
       "amedas_station": "東京",
       "precipitation10m_mm": 0.0
     }
