@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T08:05:40.328931",
-  "total_observations": 3510806,
-  "observations_with_weather": 3506485,
+  "generated_at": "2026-12-15T08:38:53.081175",
+  "total_observations": 3514696,
+  "observations_with_weather": 3510375,
   "observations_before_weather_tracking": 4321,
   "period_start": "2026-10-02 08:56:08.104420",
-  "period_end": "2026-12-15 06:06:47.284011",
+  "period_end": "2026-12-15 08:35:24.725924",
   "delay_seconds": {
     "mean": 195.2,
     "median": 107.0,
@@ -12,8 +12,8 @@
     "min": -854.0
   },
   "weather_coverage": {
-    "rows_with_precipitation_data": 3500965,
-    "rows_total": 3506485,
+    "rows_with_precipitation_data": 3504855,
+    "rows_total": 3510375,
     "rows_with_rain_detected": 107983
   },
   "daily": [
@@ -463,51 +463,51 @@
     },
     {
       "date": "2026-12-15",
-      "n": 37,
-      "mean_delay": 70.37837837837837,
+      "n": 3927,
+      "mean_delay": 160.41227400050929,
       "n_rain": 0
     }
   ],
   "latest_observations": [
     {
-      "actual_time": "2026-12-15T06:06:01+09:00",
-      "busroute": "Rinkai28-2",
-      "busstop": "堀江団地",
-      "delay_seconds": 61.0,
-      "amedas_station": NaN,
-      "precipitation10m_mm": NaN
+      "actual_time": "2026-12-15T08:35:06+09:00",
+      "busroute": "Higashi42-2",
+      "busstop": "蔵前一丁目",
+      "delay_seconds": 126.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-15T06:05:57+09:00",
-      "busroute": "Rinkai28-2",
-      "busstop": "仲町西組",
-      "delay_seconds": 57.0,
-      "amedas_station": NaN,
-      "precipitation10m_mm": NaN
-    },
-    {
-      "actual_time": "2026-12-15T06:05:57+09:00",
-      "busroute": "Ume74Kou",
-      "busstop": "成木二丁目自治会館前",
-      "delay_seconds": 57.0,
-      "amedas_station": NaN,
-      "precipitation10m_mm": NaN
-    },
-    {
-      "actual_time": "2026-12-15T06:05:56+09:00",
+      "actual_time": "2026-12-15T08:35:06+09:00",
       "busroute": "Ume76Hei",
-      "busstop": "吉野梅林",
-      "delay_seconds": 116.0,
-      "amedas_station": NaN,
-      "precipitation10m_mm": NaN
+      "busstop": "和田町会館前",
+      "delay_seconds": 6.0,
+      "amedas_station": "青梅",
+      "precipitation10m_mm": 0.0
     },
     {
-      "actual_time": "2026-12-15T06:05:55+09:00",
-      "busroute": "Kita47",
-      "busstop": "都立足立高校前",
-      "delay_seconds": 55.0,
-      "amedas_station": NaN,
-      "precipitation10m_mm": NaN
+      "actual_time": "2026-12-15T08:35:04+09:00",
+      "busroute": "Ue69",
+      "busstop": "春日駅前",
+      "delay_seconds": 4.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-15T08:35:03+09:00",
+      "busroute": "Kusa63",
+      "busstop": "東洋大学前",
+      "delay_seconds": 303.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
+    },
+    {
+      "actual_time": "2026-12-15T08:35:03+09:00",
+      "busroute": "Ou40Kou",
+      "busstop": "西新井駅入口",
+      "delay_seconds": 3.0,
+      "amedas_station": "東京",
+      "precipitation10m_mm": 0.0
     }
   ]
 }
