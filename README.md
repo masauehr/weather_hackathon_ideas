@@ -47,7 +47,7 @@
 
 | 案 | 内容 | 状況 |
 |---|---|---|
-| ID-37 バス遅延×天気 | ODPT（公共交通オープンデータ）の都営バスのリアルタイム位置情報＋時刻表から遅延（秒）を算出し、最寄りアメダス観測点の降水量と突き合わせて相関を検証（ODPTは履歴アーカイブが無いため、今から定期ポーリングして自分でログを蓄積している） | **データ収集終了（2026-12-15、約354万件）**。再推定: 雨の日は平均遅延+28秒の傾向（比べ方で差は変わる・因果は未確認）。最終の収集状況は[モニターページ](https://masauehr.github.io/weather_hackathon_ideas/)で確認可能。詳細・途中経過は [experiments/id37_bus_delay_weather/README.md](experiments/id37_bus_delay_weather/README.md) |
+| ID-37 バス遅延×天気 | ODPT（公共交通オープンデータ）の都営バスのリアルタイム位置情報＋時刻表から遅延（秒）を算出し、最寄りアメダス観測点の降水量と突き合わせて相関を検証（ODPTは履歴アーカイブが無いため、今から定期ポーリングして自分でログを蓄積している） | **プロジェクト終了（2026-12-15、約354万件）**。[最終報告](experiments/id37_bus_delay_weather/REPORT.md)・[発表資料PDF](experiments/id37_bus_delay_weather/report/id37_report.pdf)。再推定: 雨の日は平均遅延+28秒の傾向（比べ方で差は変わる・因果は未確認）。最終の収集状況は[モニターページ](https://masauehr.github.io/weather_hackathon_ideas/)で確認可能。詳細・途中経過は [experiments/id37_bus_delay_weather/README.md](experiments/id37_bus_delay_weather/README.md) |
 
 検討のみで検証・実装を見送った案（[docs/candidates/](docs/candidates/) に詳細設計を残す）:
 
@@ -101,7 +101,7 @@
 - **ID-37「バス遅延×天気」のデータ収集を開始（2026-10-02）**: ODPT（公共交通オープンデータ）のアカウントを取得し、都営バスのリアルタイム位置情報と時刻表を突き合わせて遅延（秒）を算出するパイプラインを構築。ODPTには履歴アーカイブが無いため、5分おきのポーリング（launchd）で自分でログを蓄積中。各観測には最寄りアメダス観測点の10分降水量も付与。収集状況は[モニターページ](https://masauehr.github.io/weather_hackathon_ideas/)（30分おきに自動更新）で確認可能。詳細は [experiments/id37_bus_delay_weather/README.md](experiments/id37_bus_delay_weather/README.md)。
 - **ID-37: 降水と遅延の初回確認（2026-10-06）**: 約14万件蓄積した時点で確認したところ、記録された降水イベントはまだ2回のみ（いずれも1時間換算3〜6mm程度の弱い雨）で、降水あり/なしで遅延に差は見られなかった（Cohen's d=0.007、相関r=0.001）。強い雨のイベントが観測されるか、十分な件数が蓄積されるまで判断は保留。
 - **ID-37: 予備解析（2026-11-05）**: 約109万イベント・35日で、路線＋日付＋曜日×時間帯の固定効果つき回帰により、降水ありで平均遅延+25秒（全日 t=3.3）／+30秒（平日 t=3.8）、5分超遅延の確率+3.5〜4.2pp。雨の日を1日ずつ除いても+17〜29秒で符号不変。ただし固定効果なしでは有意でなく、同日・同路線・同時間帯の単純対比では+3秒に縮む（推定が設計に敏感）。降水日は実質8日・弱い雨が大半で、**「弱い雨で遅延がやや増える傾向」止まり、強雨・因果は未確認**。次は降水日と強雨（10分降水1mm以上）が増えてからの再推定。詳細は [experiments/id37_bus_delay_weather/README.md](experiments/id37_bus_delay_weather/README.md)。
-- **ID-37: 再推定と収集終了（2026-12-15）**: 74日・約345万イベントで降水ありの平均遅延+28秒（t=4.3）、11/6以降だけでも+27秒で再現。同日対比では+5秒と小さく、因果は未確認。この日でデータ収集を終了（launchd停止）。詳細は [experiments/id37_bus_delay_weather/README.md](experiments/id37_bus_delay_weather/README.md)。
+- **ID-37: 再推定と収集終了（2026-12-15）**: 74日・約345万イベントで降水ありの平均遅延+28秒（t=4.3）、11/6以降だけでも+27秒で再現。同日対比では+5秒と小さく、因果は未確認。この日でデータ収集を終了（launchd停止）し、プロジェクトも終了。[最終報告](experiments/id37_bus_delay_weather/REPORT.md)と発表資料を作成。詳細は [experiments/id37_bus_delay_weather/README.md](experiments/id37_bus_delay_weather/README.md)。
 - 次: 3分デモ筋書きを [docs/candidates/c32_weather_chart_vlm.md](docs/candidates/c32_weather_chart_vlm.md) をもとに詰める → ハッカソン要項の確認（[plan.md](plan.md) フェーズ4）。
 
 ## 🛠️ 実装メモ
