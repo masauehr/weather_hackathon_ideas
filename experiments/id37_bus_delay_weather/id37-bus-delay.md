@@ -17,6 +17,9 @@ cd ~/projects/weather_hackathon_ideas/experiments/id37_bus_delay_weather
 ```
 生データ（`data/`、約1.2GB、git管理外）が手元にある場合のみ、上の2行目までを再実行できる。
 
+## 残したデータ
+`data/`（約1.2GB）は、ディスクの空きが足りなくなったら削除する予定。詳細はバックアップマニュアル（`mac_backup/mac-backup.md`）の「削除予定のデータ」を参照。
+
 ## 停止した定期実行
 `~/Library/LaunchAgents/com.user.id37_bus_delay.plist.disabled` と
 `com.user.id37_publish_stats.plist.disabled`（削除せず改名して無効化）。
