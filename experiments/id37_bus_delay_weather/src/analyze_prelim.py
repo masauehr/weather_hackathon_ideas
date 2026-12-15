@@ -9,7 +9,8 @@
             自由度補正なしの簡易版なので、やや楽観的な点に注意。
   - 降水: 直近10分降水量（最寄りアメダス）。0 / 0.5mm / 1.0mm以上 の3区分（観測値は0.5mm刻み）と有無の2通り。
 
-使い方: python3 src/analyze_prelim.py  （結果は results/prelim/ に出力）
+使い方: python3 src/analyze_prelim.py [出力名] [最終日YYYY-MM-DD]
+  （結果は results/<出力名>/ に出力。省略時は prelim・全期間）
 """
 import os
 import sys
@@ -18,7 +19,8 @@ import pandas as pd
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CSV = os.path.join(BASE, "data", "processed", "bus_delay_log.csv")
-OUT = os.path.join(BASE, "results", "prelim")
+OUT = os.path.join(BASE, "results", sys.argv[1] if len(sys.argv) > 1 else "prelim")
+UNTIL = sys.argv[2] if len(sys.argv) > 2 else None
 os.makedirs(OUT, exist_ok=True)
 
 
@@ -36,6 +38,8 @@ def load():
     d["hour"] = t.dt.hour
     d["dow"] = t.dt.dayofweek
     d["dowhour"] = d["dow"] * 24 + d["hour"]
+    if UNTIL:
+        d = d[d["date"] <= UNTIL]
     return d.reset_index(drop=True)
 
 
