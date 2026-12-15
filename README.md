@@ -1,5 +1,7 @@
 # weather_hackathon_ideas
 
+> **2026-12-15: ハッカソン準備は一旦終了。** ID-37（バス遅延×天気）は[最終報告](experiments/id37_bus_delay_weather/REPORT.md)をもって終了。以下の記述は終了時点のもので、再開する場合は [plan.md](plan.md) から。
+
 詳しくは [hackathon_ideas_summary.pptx](hackathon_ideas_summary.pptx)（成果一覧の資料）を参照
 
 気象データ × 各種データの相関分析・機械学習予測モデル・生成AI活用の**アイデア出し**を行うプロジェクト。

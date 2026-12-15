@@ -2,6 +2,10 @@
 
 **[← README（目次）](README.md)** ・ 関連: [evaluation](docs/evaluation.md) ・ [candidates](docs/candidates/README.md) ・ [correlation_studies](docs/correlation_studies.md) ・ [data_sources](docs/data_sources.md)
 
+## 一旦終了（2026-12-15）
+
+ハッカソン準備全体を一旦終了する。下の未完了項目は、再開するときの候補として残す。
+
 ## 確定要項（ハッカソン情報が判明したら埋める）
 
 - 名称 / 主催:

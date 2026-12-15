@@ -1,6 +1,7 @@
 # ID-37 バス遅延×天気（終了）
 
 都営バスの遅れと雨の関係を調べた検証。**2026-12-15 に終了**（データ収集・解析とも）。
+同日、ハッカソン準備全体（`weather_hackathon_ideas`）も一旦終了した。
 場所: `weather_hackathon_ideas/experiments/id37_bus_delay_weather/`
 
 ## 成果物
