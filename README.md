@@ -44,12 +44,7 @@
 | [ID-25](docs/idea_catalog.md) 生鮮野菜価格の気象先行指標 | 産地（前橋）の真夏日数 → 東京の葉物卸売価格・入荷量の先行性を統計的に検証（相関の当たり付けが目的、Web/生成AI部分は未実装） | 本リポジトリ内 [experiments/cs07_veg_price/](experiments/cs07_veg_price/) で検証済み。真夏日+10日→翌月価格+約10%（p=0.001）だが、月次2値の早期警戒アラートとしては弱い（AUC≈0.55）。結果まとめ: [SPINACH_FINDINGS.md](experiments/cs07_veg_price/SPINACH_FINDINGS.md) |
 | [ID-35](docs/idea_catalog.md) 極端気象の合成データ生成 | 気象庁ベストトラック（台風の中心気圧時系列）を条件付きVAEで学習し、「もっと強い台風」の合成データ生成＋妥当性チェック＋Claudeによる平文説明レポートまで実装 | 本リポジトリ内 [experiments/id35_synthetic_typhoon/](experiments/id35_synthetic_typhoon/README.md) で検証済み。観測範囲内は追従するが、観測史上最低(870hPa)を大きく下回る条件はこの構成では指定通りに生成できない（一部GO） |
 | [ID-01](docs/idea_catalog.md) 再エネ出力予測＋需給ナレーション | 太陽光の出力制御（カーテイルメント）が天気・曜日・季節で説明できるかを九州・沖縄の実際の出力制御実績で比較＋ロジスティック回帰＋GenAI角（天気予報→予測→平文説明） | 独立プロジェクト [solar_curtailment_kyushu](https://github.com/masauehr/solar_curtailment_kyushu) として実装・公開済み（2026-10-02切り出し）。**九州は制御日の日照時間が非制御日の約1.8倍（曜日統制後も差が残る）と強い相関**のため九州エリアを推奨。季節（月）を特徴量に加えた上で、単一点より九州全体の面平均で見るとロジスティック回帰でROC-AUC 0.924まで改善、**天気予報→予測→Claudeの平文説明（確率付き明確判定）のGenAIパイプラインも実証済み（GO）**。Jupyterノートブック教材つき |
-
-### 🔬 試行中（データ収集・検証中）
-
-| 案 | 内容 | 状況 |
-|---|---|---|
-| ID-37 バス遅延×天気 | ODPT（公共交通オープンデータ）の都営バスのリアルタイム位置情報＋時刻表から遅延（秒）を算出し、最寄りアメダス観測点の降水量と突き合わせて相関を検証（ODPTは履歴アーカイブが無いため、今から定期ポーリングして自分でログを蓄積している） | **プロジェクト終了（2026-12-15、約354万件）**。[最終報告](experiments/id37_bus_delay_weather/REPORT.md)・[発表資料PDF](experiments/id37_bus_delay_weather/report/id37_report.pdf)。再推定: 雨の日は平均遅延+28秒の傾向（比べ方で差は変わる・因果は未確認）。最終の収集状況は[モニターページ](https://masauehr.github.io/weather_hackathon_ideas/)で確認可能。詳細・途中経過は [experiments/id37_bus_delay_weather/README.md](experiments/id37_bus_delay_weather/README.md) |
+| [ID-37](experiments/id37_bus_delay_weather/README.md) バス遅延×天気 | 都営バスの位置情報・時刻表（ODPT）から遅延を算出し、アメダス降水量と突き合わせて検証。雨のときは平均+28秒の傾向（比べ方で差は変わる・因果は未確認）。生成AI部分は未実装 | 本リポジトリ [experiments/id37_bus_delay_weather](experiments/id37_bus_delay_weather/)（収集・解析を実装、2026-12-15終了）。[最終報告](experiments/id37_bus_delay_weather/REPORT.md)・[発表資料PDF](experiments/id37_bus_delay_weather/report/id37_report.pdf)・[収集モニター](https://masauehr.github.io/weather_hackathon_ideas/) |
 
 検討のみで検証・実装を見送った案（[docs/candidates/](docs/candidates/) に詳細設計を残す）:
 
