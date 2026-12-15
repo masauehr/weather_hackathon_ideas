@@ -52,10 +52,10 @@
 </head>
 <body>
   <h1>バス遅延 × 天気 データ収集モニター</h1>
-  <p class="sub">東京都交通局(都営バス)のリアルタイム遅延を5分おきにポーリングし、最寄りアメダス観測点の降水量と突き合わせて蓄積中。
+  <p class="sub">東京都交通局(都営バス)のリアルタイム遅延を5分おきにポーリングし、最寄りアメダス観測点の降水量と突き合わせて蓄積したもの。<strong>データ収集は2026-12-15で終了</strong>。
     <a href="https://github.com/masauehr/weather_hackathon_ideas/tree/main/experiments/id37_bus_delay_weather" target="_blank" rel="noopener">プロジェクト詳細</a></p>
 
-  <div id="empty" hidden>まだ観測データがありません。収集が始まると自動で表示されます。</div>
+  <div id="empty" hidden>観測データがありません。</div>
 
   <div id="content" hidden>
     <div class="grid">
@@ -137,13 +137,12 @@ async function load() {
         </tr>`;
     }).join('');
 
-    document.getElementById('updated').textContent = '最終更新: ' + new Date(s.generated_at).toLocaleString('ja-JP') + '（約30分おきに自動更新）';
+    document.getElementById('updated').textContent = '最終更新: ' + new Date(s.generated_at).toLocaleString('ja-JP') + '（収集終了）';
   } catch (e) {
     document.getElementById('updated').textContent = 'データの読み込みに失敗しました: ' + e;
   }
 }
 load();
-setInterval(load, 60000);
 </script>
 </body>
 </html>
